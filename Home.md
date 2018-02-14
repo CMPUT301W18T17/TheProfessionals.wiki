@@ -7,7 +7,7 @@ Our app is used to connect those who require help with those who can provide the
 Key terms are listed below:   
 
 #### Task 
-The object shared between Requesters and Providers. There is one task, but all of its attributes will not be shown between the Requester and Provider. A task will hold the following items:
+This is the job required by the requester and fulfilled by the provider. There is one task, but all of its attributes will not be shown between the Requester and Provider. A task will hold the following items:
 1. _Requester_ - name of requester available to both requester and provider. Created automatically when requester creates task. 
 1. _Title_  - available to both requester and provider. Requester inputs. 
 1. _Description_ - available to both requester and provider.  Requester inputs. 
