@@ -57,10 +57,14 @@ A user must be in either the Provider or Requester view. Views are clearly disti
 
 * **Requester View**: The UI options and actions available to a user in the Task Requester state  
     * UI VIEWS
-        * **Requester Task View** - The detailed UI and fields that show to the Task requester  
-        * **Requester Bid View** -  The list view of bids a task requester has placed bids on  
-        * **Requester AssignedList View** -  The list view of tasks a task requester has with Assigned status
-        * **Requested Tasklist View** -  The list view of tasks a task requester has with Open or Bidded status. 
+        * **Requester Task View** - The detailed UI and fields that show to the Task requester
+            * **Requester Task View Requested view** detailed UI and fields when task is in 'Requested State'
+            * **Requester Task View Bidded view** detailed UI and fields when task is in 'Bidded State' 
+            * **Requester Task View Assigned view** detailed UI and fields when task is in 'Assigned State'
+            * **Requester Task View Done view** detailed UI and fields when task is in 'Done State'
+        * **Requester BidList View** -  The list view of bids a task requester has with status "Bidded"
+        * **Requester AssignedList View** -  The list view of tasks a task requester has with status "Assigned"
+        * **Requested TaskList View** -  The list view of tasks a task requester has with Status "Assigned" or "Bidded". 
     * ACTIONS
         * **Add Task** The action item (button click) in lower menu to create a task. Only available in the Requester View.
         * **View Requested Tasks** The action item (button click) in lower menu to view tasklist. Only available in the Requester View.  
