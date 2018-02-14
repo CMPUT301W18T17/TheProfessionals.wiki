@@ -15,7 +15,7 @@
 * [Use Case 05.05.01] # TO ADD  
 * [Use Case 05.06.01] # TO ADD
 * [Use Case 05.07.01] # TO ADD 
-* [Use Case 6.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.01.01.md) View my assigned task list (provider)
+* [Use Case 6.01.01](#6.01.01) View my assigned task list (provider)
 * [Use Case 6.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.02.01.md) View my assigned Task List (requester)  
 * [Use Case 6.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
 * [Use Case 7.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2007.01.01.md) Change my task status (Done)  
@@ -29,6 +29,20 @@
 * [Use Case 10.02.01] # TO ADD  
 * [Use Case 10.03.01] # TO ADD
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="6.01.01">**6.01.01**</a>  |
+| Name | View my assigned task list (provider)  |
+| Participating Actors| |Task Provider|
+|Goal |For a task to be added while offline and synced once online |
+|Trigger | User selects “View my tasks” |
+| Precondition |User has account. (User does not have to have assigned tasks) |
+| Postcondition|User will either see a list of his/her tasks in status “Assigned” or, will see an empty screen informing the user they have no tasks currently|
+|Basic Flow|  1. System will present a scrollable list of tasks. Each item will show the amount of  my bid, the status (either “Assigned” or “Completed”), the name of the requester, and the title of the task. There is also an option to view only those in “Assigned” or “Completed”  <br/> 2. User selects “Assigned”  <br/>3. System filters list to only present tasks in status “Assigned”. The system presents a UI similar to 1, except “Assigned” is clearly selected.  <br/>4. User selects “Completed”  <br/>5. System filters list to only present tasks in status “Completed”. The system presents a UI similar to 1, except “Completed” is clearly selected.|
+|Alternative Flow| *View Task*  <br/>3.1 or 5.1 User Selects an item  <br/>3.2 or 5.2 System proceeds to US 06.03.01
+stem proceeds  to US 09.02.01  |
+|Exception Flow| |
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -41,7 +55,7 @@
 | Postcondition|While offline - A task will be created/stored locally When online - task will be synced with db and updated.|
 |Basic Flow|   1. System presents user with flow from US 01.01.01  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
 |Alternative Flow||
-|Exception Flow| System was unable to sync data  <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
+|Exception Flow| System was unable to sync data   <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
