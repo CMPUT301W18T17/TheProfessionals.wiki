@@ -3,7 +3,7 @@ Welcome to the TheProfessionals wiki!
 
 ## Teams Members
 * Allison B - sewingpillows
-* 
+* Logan Y - LoganYue
 * 
 
 Project Part 2 Deliverables
