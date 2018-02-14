@@ -36,9 +36,10 @@ A bid can be one of four states and will typically follow a transition of 'Reque
 1. _Done_ - state when task has been listed as completed by Requester.  State change initiated by action of Requester.  
 
 
-* **User**Any user who is logged into our system. They can be in either of the two states listed below:  
-    * **Requester** -  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
-    *  **Provider** -  A state in which the user can bid on created tasks, and manage any ongoing bids. 
+#### User
+A user is any user who is logged into our system. They can be in either of the two states:  
+* **Requester** -  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
+*  **Provider** -  A state in which the user can bid on created tasks, and manage any ongoing bids. 
   
 A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. 
 
