@@ -20,8 +20,8 @@
 * [Use Case 6.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
 * [Use Case 7.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2007.01.01.md) Change my task status (Done)  
 * [Use Case 7.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2007.02.01.md)  Change my task status (Requested)  
-* [Use Case 8.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2008.01.01.md)  Add task offline  
-* [Use Case 8.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2008.02.01.md)  Edit task offline  
+* [Use Case 8.01.01](#8.01.01)  Add task offline  
+* [Use Case 8.02.01](#8.02.01)  Edit task offline  
 * [Use Case 09.01.01] # TO ADD  
 * [Use Case 09.02.01] # TO ADD  
 * [Use Case 09.03.01] # TO ADD 
@@ -32,7 +32,20 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |  8.01.01 |
+| ID |   <a name="8.01.01">**8.01.01**</a>  |
+| Name | Add task offline  |
+| Participating Actors| |Task Requester|
+|Goal |For a task to be added while offline and synced once online |
+|Trigger | User follows prompt of “Edit Task” in US 01.03.011 |
+| Precondition |User has account and is currently offline |
+| Postcondition|While offline - A task will be created/stored locally When online - task will be synced with db and updated.|
+|Basic Flow|   1. System presents user with flow from US 01.01.01  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
+|Alternative Flow||
+|Exception Flow| System was unable to sync data  <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="8.02.01">**8.02.01**</a>  |
 | Name | Edit task offline  |
 | Participating Actors| |Task Requester|
 |Goal | For a task to be edited while offline and synced once online |
@@ -41,4 +54,6 @@
 | Postcondition|While offline - The edited task will be updated/stored locally When online - task will be synced with db and updated.|
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
-|Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  
+|Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
+
+
