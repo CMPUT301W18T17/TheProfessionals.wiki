@@ -3,4 +3,4 @@
 * [Use Case 03.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/UserCase/Docs/US%2003.01.01.md) Create a Profile
 * [Use Case 03.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/UserCase/Docs/US%2003.02.01.md) Edit Profile
 * [Use Case 3.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/UserCase/Docs/US%2003.03.01.md) Retrieve Contact Info  
-[US 04.01.01 & US 04.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/UserCase/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search
+* [US 04.01.01 & US 04.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/UserCase/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search
