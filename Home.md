@@ -45,7 +45,7 @@ A user must be in either the Provider or Requester view. Views are clearly disti
 
 
 * **Provider View**: The UI options and actions available to a user in the Task Provider state  
-    * UI OPTIONS
+    * UI VIEWS
        * **Provider Task View**: The detailed UI and fields that show to the Task provider  
        * **Place Bid:** The action item (button click) to place a bid on a task. Only available in the Provider View.
     * ACTIONS
@@ -55,7 +55,7 @@ A user must be in either the Provider or Requester view. Views are clearly disti
 
 
 * **Requester View**: The UI options and actions available to a user in the Task Requester state  
-    * UI OPTIONS
+    * UI VIEWS
         * **Requester Task View** - The detailed UI and fields that show to the Task requester  
         * **Requester Bid View** -  The list view of bids a task requester has placed bids on  
         * **Requester AssignedList View** -  The list view of tasks a task requester has with Assigned status
