@@ -18,7 +18,7 @@ This is the job required by the requester and fulfilled by the provider. There i
 1. _Date_ (optional) - available to both requester and provider.  Requester inputs. 
 1. _Provider_ (required with status "Assigned" +) - name of provider fufilling the task. Systems creates with action of Provider bidding. 
 1. _Bids_ (required with status "Bidded") - System creates with each bid on action of Provider.   
-1._Accepted bid_ (required with status "Assigned") - Requester selects from Bids. 
+1. _Accepted bid_ (required with status "Assigned") - Requester selects from Bids. 
 
 #### Bid 
 A bid is placed by the provider on  task and managed by the requester. A provider may only have one active bid on a task at any given time. A bid holds the following:
