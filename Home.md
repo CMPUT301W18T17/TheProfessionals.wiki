@@ -22,8 +22,8 @@ This is the job required by the requester and fulfilled by the provider. There i
 
 #### Bid 
 A bid is placed by the provider on  task and managed by the requester. A provider may only have one active bid on a task at any given time. A bid holds the following:
-1. _Provider name_ -a utomatically created when a provider  places a bid)
-1. _Bid Amount_ - input from provider)
+1. _Provider name_ - automatically created when a provider places a bid. 
+1. _Bid Amount_ - input from provider. 
 1. _Bid Status_ -  action only a available to the requester which allows the requester to decline or accept a bid  
     1. _Declined bid_ - means the bid will be removed from the task  
     1. _Accepted bid_ - mean a bid is accepted, at which point all other bids will be removed from the tasks. 
