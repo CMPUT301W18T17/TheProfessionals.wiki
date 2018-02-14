@@ -1,7 +1,20 @@
+* [Use Case 01.01.01] # TO ADD  
+* [Use Case 01.02.01] # TO ADD  
+* [Use Case 01.03.01] # TO ADD
+* [Use Case 01.04.01] # TO ADD  
+* [Use Case 02.01.01] # TO ADD  
+* [Use Case 02.02.01] # TO ADD    
 * [Use Case 3.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.01.01.md) Create a Profile
 * [Use Case 3.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.02.01.md) Edit Profile
 * [Use Case 3.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.03.01.md) Retrieve Contact Info  
 * [Use Case 4.01.01 & 4.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search  
+* [Use Case 05.01.01] # TO ADD  
+* [Use Case 05.02.01] # TO ADD  
+* [Use Case 05.03.01] # TO ADD
+* [Use Case 05.04.01] # TO ADD 
+* [Use Case 05.05.01] # TO ADD  
+* [Use Case 05.06.01] # TO ADD
+* [Use Case 05.07.01] # TO ADD 
 * [Use Case 6.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.01.01.md) View my assigned task list (provider)
 * [Use Case 6.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.02.01.md) View my assigned Task List (requester)  
 * [Use Case 6.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
@@ -9,3 +22,9 @@
 * [Use Case 7.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2007.02.01.md)  Change my task status (Requested)  
 * [Use Case 8.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2008.01.01.md)  Add task offline  
 * [Use Case 8.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2008.02.01.md)  Edit task offline  
+* [Use Case 09.01.01] # TO ADD  
+* [Use Case 09.02.01] # TO ADD  
+* [Use Case 09.03.01] # TO ADD 
+* [Use Case 10.01.01] # TO ADD  
+* [Use Case 10.02.01] # TO ADD  
+* [Use Case 10.03.01] # TO ADD
