@@ -7,7 +7,7 @@ Our app is used to connect those who require help with those who can provide the
 Key terms are listed below:   
 
 #### Task 
-This is the job required by the requester and fulfilled by the provider. There is one task, but not all of its attributes will be shown between the Requester and Provider. A task will hold the following items:
+This is the job required by the [requester](#r1) and fulfilled by the [provider](#p1). There is one task, but not all of its attributes will be shown between the Requester and Provider. A task will hold the following items:
 1. _Requester_ - name of requester available to both requester and provider. Created automatically when requester creates task. 
 1. _Title_  - available to both requester and provider. Requester inputs. 
 1. _Description_ - available to both requester and provider.  Requester inputs. 
@@ -38,8 +38,8 @@ A bid can be one of four states and will typically follow a transition of 'Reque
 
 #### User
 A user is any user who is logged into our system. They can be in either of the two states:  
-* **Requester** -  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
-*  **Provider** -  A state in which the user can bid on created tasks, and manage any ongoing bids. 
+* <a name="r1">**Requester**</a> -  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
+*  <a name="p1">**Provider**</a> -  A state in which the user can bid on created tasks, and manage any ongoing bids. 
   
 A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. 
 
