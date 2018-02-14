@@ -6,25 +6,44 @@ Below are some important terms used to differentiate our users and actions:
 **User**
 ***
 : Any user who is logged into our system. They can be in either of the two states listed below:  
-**Requester**:  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
+* **Requester**:  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
 **Provider**: A state in which the user can bid on created tasks, and manage any ongoing bids.   
 A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. 
 
-**Provider View**: The UI options and actions available to a user in the Task Provider state  
-**Requester View**: The UI options and actions available to a user in the Task Requester state  
+* **Provider View**: The UI options and actions available to a user in the Task Provider state  
+    * UI OPTIONS
+       * **Provider Task View**: The detailed UI and fields that show to the Task provider  
+       * **Place Bid:** The action item (button click) to place a bid on a task. Only available in the Provider View.
+    * ACTIONS
+       * **Place Bid:** The action item (button click) to place a bid on a task from the "Provider TaskList view". Only available in the Provider View.
 
 
 
-**Requester Task View**: The detailed UI and fields that show to the Task requester  
-**Requester Bid View**: The list view of bids a task requester has placed bids on  
-**Requester Assigned View**: The list view of tasks a task requester has been assigned  
-**Add Task** The action item (button click) to create at task. Only available in the Requester View.
 
-**Provider Task View**: The detailed UI and fields that show to the Task provider  
-**Place Bid:** The action item (button click) to place a bid on a task. Only available in the Provider View.
+* **Requester View**: The UI options and actions available to a user in the Task Requester state  
+    * UI OPTIONS
+        * **Requester Task View** - The detailed UI and fields that show to the Task requester  
+        * **Requester Bid View** -  The list view of bids a task requester has placed bids on  
+        * **Requester AssignedList View** -  The list view of tasks a task requester has with Assigned status
+        * **Requested Tasklist View** -  The list view of tasks a task requester has with Open or Bidded status. 
+    * ACTIONS
+        * **Add Task** The action item (button click) in lower menu to create a task. Only available in the Requester View.
+        * **View Requested Tasks** The action item (button click) in lower menu to view tasklist. Only available in the Requester View.  
+        * **Edit Task** The action item (button click) on each task in "Requested Tasklist View" or "Requester AssignedList View". Only available in the Requester View.
+        * **Delete Task** The action item (button click) on each task in "Requested Tasklist View". Only available in the Requester View.
+        * **Decline Bid** The action item (button click) on each bid in "Requester Task View". Only available in the Requester View.
+        * **Accept Bid** The action item (button click) on each bid in "Requester Task View". Only available in the Requester View.
+        * **Set Done** The action item (button click) on task "Requester Task View" when Task Status is Assigned. Only available in the Requester View.
+        * **Set Requested** The action item (button click) on task "Requester Task View" when Task Status is Assigned. Only available in the Requester View.
 
 
-#### Task: 
+
+
+
+
+
+
+#### Task 
 The object shared between Requesters and Providers. There is one task, but all of its attributes will not be shown between the Requester and Provider. A task will hold the following items:
 1. _Requester_ - name of requester available to both requester and provider. Created automatically when requester creates task. 
 1. _Title_  - available to both requester and provider. Requester inputs. 
@@ -38,7 +57,7 @@ The object shared between Requesters and Providers. There is one task, but all o
 1. _Bids_ (required with status "Bidded") - System creates with each bid on action of Provider. 
 1._Accepted bid_ (required with status "Assigned") - Requester selects from Bids. 
 
-#### Bid: 
+#### Bid 
 A bid is placed by the provider on  task and managed by the requester. A provider may only have one active bid on a task at any given time. A bid holds the following:
 1. _Provider name_ -a utomatically created when a provider  places a bid)
 1. _Bid Amount_ - input from provider)
