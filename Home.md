@@ -6,8 +6,8 @@ Below are some important terms used to differentiate our users and actions:
 **User**
 ***
 : Any user who is logged into our system. They can be in either of the two states listed below:  
-**Requester**:  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, eventually select the person who will fufill the task (the Task Provider)  
-**Provider**: A state in which the user can bid on created tasks, and manage any ongoing bids. 
+**Requester**:  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
+**Provider**: A state in which the user can bid on created tasks, and manage any ongoing bids.   
 A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. 
 
 **Provider View**: The UI options and actions available to a user in the Task Provider state  
