@@ -12,5 +12,5 @@ Below are some important terms used to differentiate our users and actions:
 **Place Bid:** The action item (button click) to place a bid on a task  
 **Requester Task View**: The detailed UI and fields that show to the Task requester  
 **Provider Task View**: The detailed UI and fields that show to the Task provider  
-**Requester Bid View**: The list view of bids a task requester has placed bids on 
+**Requester Bid View**: The list view of bids a task requester has placed bids on  
 **Requester Assigned View**: The list view of tasks a task requester has been assigned  
