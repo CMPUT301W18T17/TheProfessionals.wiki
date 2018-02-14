@@ -17,7 +17,7 @@ This is the job required by the requester and fulfilled by the provider. There i
 1. _Photo_ (optional) - available to both requester and provider.  Requester inputs. 
 1. _Date_ (optional) - available to both requester and provider.  Requester inputs. 
 1. _Provider_ (required with status "Assigned" +) - name of provider fufilling the task. Systems creates with action of Provider bidding. 
-1. _Bids_ (required with status "Bidded") - System creates with each bid on action of Provider. 
+1. _Bids_ (required with status "Bidded") - System creates with each bid on action of Provider.   
 1._Accepted bid_ (required with status "Assigned") - Requester selects from Bids. 
 
 #### Bid 
