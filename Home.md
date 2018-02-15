@@ -9,7 +9,7 @@ Welcome to the TheProfessionals wiki!
 
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases)
-* User Interface Mockup and Storyboard # TO ADD  
+* [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Interface-Mockups)
 * Release Planning  # To ADD  
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Terms--and-Copyright-Notice)
 
