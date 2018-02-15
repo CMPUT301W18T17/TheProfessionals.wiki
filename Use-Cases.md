@@ -68,7 +68,7 @@
 |Trigger |Task Requester selects a task from their task view page (see 01.02.01)|
 | Precondition |Task requester has a task request to edit.<br/>This task may not be assigned or done.|
 | Postcondition|System saves changes to the task requestor’s task and<br/>returns them to task view page|
-|Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>     3.1 Title<br/>     3.2 Description<br/>     3.3 Picture<br/>     3.4 Location<br/>     3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
+|Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>&nbsp;&nbsp;3.1 Title<br/>&nbsp;&nbsp;3.2 Description<br/>&nbsp;&nbsp;3.3 Picture<br/>&nbsp;&nbsp;3.4 Location<br/>&nbsp;&nbsp;3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
 |Alternative Flow|Task deletion (01.04.01)<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
 |Exception Flow|Task not editable<br/>1.1 The system notifies the user that they are unable to edit the task.|
 
@@ -107,7 +107,7 @@
 |Trigger |User selects a posted task (see Searching use cases)|
 | Precondition |Task is created|
 | Postcondition|System displays the current status of the task|
-|Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>     2.1Title<br/>     2.2 Description<br/>     2.3 Status<br/>2.4     Lowest Bit (if any)|
+|Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>&nbsp;&nbsp;2.1Title<br/>&nbsp;&nbsp;2.2 Description<br/>&nbsp;&nbsp;2.3 Status<br/>&nbsp;&nbsp;2.4 Lowest Bit (if any)|
 |Alternative Flow||
 |Exception Flow|Deleted task<br/>2.1 Task has been deleted in which case the user will be notified and returned to their previous page|
 
