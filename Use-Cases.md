@@ -54,7 +54,7 @@
 | Precondition |User has logged into his/her account and has contact information. |
 | Postcondition|User’s account’s contact information is updated|
 |Basic Flow|  1. System provides space for contact info (email, mailing address. Phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User clicks “SAVE” button <br/>4. System notifies user about the updated user information and directs user back to main page  |
-|Alternative Flow||
+|Alternative Flow|1. System provides space for contact info (email, mailing address. Phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
 |Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/>3.1. System highlights any field that is empty or in the wrong format <br/>3.2. User edits info and goes back to step 3|
 
 | TYPE | DESCRIPTION|
