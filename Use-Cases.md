@@ -204,6 +204,19 @@
 |Exception Flow| |
 
 | TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.04.01">**05.04.01**</a>  |
+| Name | View Bidded Tasks |
+| Participating Actors| Task Requester |
+|Goal |View a list of bidded tasks|
+|Trigger | User click a view my bidded tasks button |
+| Precondition | The user has bidded tasks |
+| Postcondition| On succeed, the user will see a list of his tasks with status “bidded” |
+|Basic Flow| 1. User clicks “View my bidded tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
+|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Exception Flow| If the user does not have any bidded tasks, the user will see a window with “You currently do not have any bidded tasks”. |
+
+| TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**6.01.01**</a>  |
 | Name | View my assigned task list (provider)  |
