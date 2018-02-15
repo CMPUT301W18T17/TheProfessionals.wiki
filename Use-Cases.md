@@ -46,7 +46,7 @@
 | Postcondition|A task is created with status “Requested”.|
 |Basic Flow|1. System provides space for task requester to enter <br/>“Title”, “Description”, “Location”, “Date”  and UI to add a photo. <br/>2. Task requester enters Title, Description, Location, and Date.<br/>3. Task requester selects “Add Task” button.<br/>4. System notifies task requester that Task is successfully created <br/>and task requester is redirected back to Task List view|
 |Alternative Flow|2.1 Task requester clicks “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
-|Exception Flow|Essential field exception:<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
+|Exception Flow|*Essential field exception:*<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -58,8 +58,8 @@
 | Precondition |None|
 | Postcondition|App displays all task requests posted by the requester.<br/>(titles and statuses)|
 |Basic Flow|1. Task requester requests list of tasks.<br/>2. System displays list of tasks created by requester.|
-|Alternative Flow|Edit Task<br/>2.1 Task requester selects a previously <br/>made task and is sent to an edit page (see US 01.03.01)<br/>2.1 Create Task<br/>task requester selects create task and is sent to a task creation page(see US 01.01.01)|
-|Exception Flow|No created tasks<br/>2.1 Task requester does not have any posted task requests<br/>2.2 System displays a message stating that the user does not have any created tasks|
+|Alternative Flow|*Edit Task*<br/>2.1 Task requester selects a previously <br/>made task and is sent to an edit page (see US 01.03.01)<br/>2.1 Create Task<br/>task requester selects create task and is sent to a task creation page(see US 01.01.01)|
+|Exception Flow|*No created tasks*<br/>2.1 Task requester does not have any posted task requests<br/>2.2 System displays a message stating that the user does not have any created tasks|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -71,7 +71,7 @@
 | Precondition |Task requester has a task request to edit.<br/>This task may not be assigned or done.|
 | Postcondition|System saves changes to the task requestor’s task and<br/>returns them to task view page|
 |Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>&nbsp;&nbsp;3.1 Title<br/>&nbsp;&nbsp;3.2 Description<br/>&nbsp;&nbsp;3.3 Picture<br/>&nbsp;&nbsp;3.4 Location<br/>&nbsp;&nbsp;3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
-|Alternative Flow|Task deletion (01.04.01)<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
+|Alternative Flow|*Task deletion (01.04.01)*<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
 |Exception Flow|Task not editable<br/>1.1 The system notifies the user that they are unable to edit the task.|
 
 | TYPE | DESCRIPTION|
@@ -109,9 +109,9 @@
 |Trigger |User selects a posted task (see Searching use cases)|
 | Precondition |Task is created|
 | Postcondition|System displays the current status of the task|
-|Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>&nbsp;&nbsp;2.1Title<br/>&nbsp;&nbsp;2.2 Description<br/>&nbsp;&nbsp;2.3 Status<br/>&nbsp;&nbsp;2.4 Lowest Bit (if any)|
+|Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>&nbsp;&nbsp;2.1 Title<br/>&nbsp;&nbsp;2.2 Description<br/>&nbsp;&nbsp;2.3 Status<br/>&nbsp;&nbsp;2.4 Lowest Bit (if any)|
 |Alternative Flow||
-|Exception Flow|Deleted task<br/>2.1 Task has been deleted in which case the user will be notified and returned to their previous page|
+|Exception Flow|*Deleted task*<br/>2.1 Task has been deleted in which case the user will be notified and returned to their previous page|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
