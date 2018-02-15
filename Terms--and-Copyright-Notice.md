@@ -69,7 +69,7 @@ A user must be in either the Provider or Requester view. Views are clearly disti
         * **Set Requested** The action item (button click) on task "Requester Task View" when Task Status is Assigned. Only available in the Requester View.
         ** **Select Task Map** - Action item (button click) on "Requester Task View" which allows the user to set/edit a geo-location for the task. 
 
-#### MAP  
+#### Map  
 This allows a task to be represented with a marker on the map. It has three different types of access:  
 * **Available Tasks Map** - This is all the tasks in status "Requested" or "Bidded" within 5km of the task provider.    
 * **Select Task Map** - Available to the task requester, in which they can select or edit the location of the task.  
