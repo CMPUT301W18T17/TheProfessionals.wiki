@@ -6,6 +6,8 @@ Welcome to the TheProfessionals wiki!
 * Logan Y - LoganYue
 * Hailan X - HailanXyouknow
 * Lauren H.-L. - guessworks
+* Zhipeng Z - #####
+* kaixiang #####
 
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases)
