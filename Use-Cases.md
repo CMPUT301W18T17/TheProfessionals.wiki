@@ -7,7 +7,7 @@
 * [Use Case 3.01.01](#3.01.01) Create a Profile
 * [Use Case 3.02.01](#3.02.01) Edit Profile
 * [Use Case 3.03.01](#3.03.01) Retrieve Contact Info  
-* [Use Case 4.01.01 & 4.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search  
+* [Use Case 4.01.01 & 4.02.01 (combined)](#4.01.01&4.0201) Search  
 * [Use Case 05.01.01] # TO ADD  
 * [Use Case 05.02.01] # TO ADD  
 * [Use Case 05.03.01] # TO ADD
@@ -69,6 +69,18 @@
 |Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects back button. <br/> 3. System brings user back to original view |
 |Alternative Flow| |
 |Exception Flow| |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="4.01.01&4.0201">**4.01.01 & 4.0201**</a>  |
+| Name |Search by Keywords and Show Results|
+| Participating Actors|Task Provider|
+|Goal |Get all tasks with status 'requested' or 'bidded' that have all the keywords specified|
+|Trigger |Task provider pressed the "search" button|
+| Precondition |Task provider has keywords typed in the search box.|
+| Postcondition|All tasks (with status 'requested' or 'bidded' ) that contain the keywords situated in the search box will be shown to the user in a list.|
+|Basic Flow|1. System lists all tasks that have all the keywords specified by the user. Each task has the requester’s username, title, status, lowest bid so far (if any). <br/> 2. User can scroll through the list to see the result and find the needed task   |
+|Alternative Flow|*No Search Result*  <br/> 1. There is no result with all of the keywords <br/> 1.1. System indicates there is no result|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
