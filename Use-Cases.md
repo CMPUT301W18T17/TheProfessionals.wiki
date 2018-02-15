@@ -99,6 +99,20 @@
 |Alternative Flow|*No Search Result*  <br/> 1. There is no result with all of the keywords <br/> &nbsp;&nbsp;  1.1. System indicates there is no result|
 
 | TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.01.01">**05.01.01**</a>  |
+| Name | ##TASK NAME ##|
+| Participating Actors|##ACTOR NAME##|
+|Goal |##GOAL## |
+|Trigger | ##TRIGGER## |
+| Precondition | ##PRECONDITION##|
+| Postcondition| ##POSTCONDITION## |
+|Basic Flow|  1. #STEP1## <br/>2.#STEP2## <br/> 3.#STEP3## |
+|Alternative Flow| |
+|Exception Flow| |
+
+
+| TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**6.01.01**</a>  |
 | Name | View my assigned task list (provider)  |
