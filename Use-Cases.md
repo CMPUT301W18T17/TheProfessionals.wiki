@@ -168,11 +168,11 @@
 | Name | Task Provider Bidding|
 | Participating Actors|Task Provider|
 |Goal |Allow task provider to place a bidding |
-|Trigger | User click a search result|
+|Trigger | User click a “place bid” button on view task detail window|
 | Precondition | There is at least one available(in requested or bidded status) task for bidding.|
 | Postcondition| If the task provider made a valid bidding, send the task requester a notification.|
-|Basic Flow| 1. After doing the search, the user clicks one search result which is in requested or bidded status <br/>2. The user clicks on the “bid” button. <br/> 3. A dialog box will show up and prompts the user to enter a monetary amount. <br/> 4. If the user click save button: <br/>    4.1. If the user input value is valid, then save it(add it to the list in US 05.02.01) <br/> 5. If the user clicks cancel button, then abandon the current situation and go back <br/>|
-|Alternative Flow| 1. If the user does not want to enter anything, the user can go back to the search result list |
+|Basic Flow| 1. After view the task detail <br/>2. The user clicks on the “Place Bid” button. <br/> 3. A new window will show up and prompts the user to enter a monetary amount. <br/> 4. If the user click “place bid” button: <br/>    4.1. If the user input value is valid, then post it(add it to the list in US 05.02.01) <br/> 5. If the user clicks "go back" button, then abandon the current situation and go back <br/>|
+|Alternative Flow| 1. If the user does not want to enter anything, the user can go back to the view task detail window |
 |Exception Flow| 1. If the user input value is not convertible to a number, abandon it and prompts the user to enter a new value <br/> 2. If the user input value is equal or higher than the current bid value, abandon it and prompts the user to enter a new value<br/>|
 
 | TYPE | DESCRIPTION|
