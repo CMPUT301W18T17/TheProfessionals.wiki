@@ -30,8 +30,10 @@
 * [Use Case 10.03.01] # TO ADD
 * [Use Case 11.01.01](#11.01.01) Block Task Provider
 * [Use Case 11.02.01](#11.02.01) Unblock Task Provider
-* [Use Case 11.03.01](#11.03.01) Edit Notification
+* [Use Case 11.03.01](#11.03.01) Edit Review
 * [Use Case 11.04.01](#11.04.01) Review Notification 
+* [Use Case 11.05.01]TOO ADD Add Review
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
