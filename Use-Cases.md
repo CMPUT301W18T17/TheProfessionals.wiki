@@ -102,16 +102,15 @@
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.01.01">**05.01.01**</a>  |
-| Name | ##TASK NAME ##|
-| Participating Actors|##ACTOR NAME##|
-|Goal |##GOAL## |
-|Trigger | ##TRIGGER## |
-| Precondition | ##PRECONDITION##|
-| Postcondition| ##POSTCONDITION## |
+| Name | Task Provider Bidding|
+| Participating Actors|Task Provider|
+|Goal |Allow task provider to place a bidding |
+|Trigger | User click a search result|
+| Precondition | There is at least one available(in requested or bidded status) task for bidding.|
+| Postcondition| If the task provider made a valid bidding, send the task requester a notification.|
 |Basic Flow|  1. #STEP1## <br/>2.#STEP2## <br/> 3.#STEP3## |
 |Alternative Flow| |
 |Exception Flow| |
-
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
