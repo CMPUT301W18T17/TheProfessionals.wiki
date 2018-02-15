@@ -131,13 +131,13 @@
 | ID |   <a name="3.02.01">**3.02.01**</a>  |
 | Name |Edit Profile|
 | Participating Actors|Users|
-|Goal |Contact info is updated for this specific user.|
+|Goal |Contact info and/or profile picture are updated for this specific user.|
 |Trigger | User selected the option “Edit Profile”|
 | Precondition |User has logged into his/her account and has contact information. |
-| Postcondition|User’s account’s contact information is updated|
+| Postcondition|User’s account’s contact information and/or profile picture are updated|
 |Basic Flow|  1. System provides space for contact info (email and phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User clicks “SAVE” button <br/>4. System notifies user about the updated user information and directs user back to main page  |
-|Alternative Flow|1. System provides space for contact info (email and phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
-|Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/> &nbsp;&nbsp; 3.1. System highlights any field that is empty or in the wrong format <br/> &nbsp;&nbsp; 3.2. User edits info and goes back to step 3|
+|Alternative Flow| *User edits profile picture* <br/>2. User types in new contact information in corresponding fields and/or clicks on profile picture<br/> &nbsp;&nbsp; 2.1. System allows user to select a photo and brings user back to the editing page with the new photo in place. <br/> &nbsp;&nbsp; 2.2. Goes back to step 3 in basic flow. <br/><br/>*User Cancels* <br/> 1. System provides space for contact info (email and phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
+|Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/> &nbsp;&nbsp; 3.1. System highlights any field that is empty or in the wrong format <br/> &nbsp;&nbsp; 3.2. User edits info and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.||
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
