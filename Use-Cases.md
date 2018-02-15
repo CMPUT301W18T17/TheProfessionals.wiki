@@ -4,10 +4,10 @@
 * [Use Case 01.04.01](#1.04.01) Delete a task  
 * [Use Case 02.01.01](#2.01.01) Set Task Status
 * [Use Case 02.02.01](#2.02.01) Task Status   
-* [Use Case 3.01.01](#3.01.01) Create a Profile
-* [Use Case 3.02.01](#3.02.01) Edit Profile
-* [Use Case 3.03.01](#3.03.01) Retrieve Contact Info  
-* [Use Case 4.01.01 & 4.02.01 (combined)](#4.01.01&4.02.01) Search  
+* [Use Case 03.01.01](#3.01.01) Create a Profile
+* [Use Case 03.02.01](#3.02.01) Edit Profile
+* [Use Case 03.03.01](#3.03.01) Retrieve Contact Info  
+* [Use Case 04.01.01 & 04.02.01 (combined)](#4.01.01&4.02.01) Search  
 * [Use Case 05.01.01](#05.01.01) Task Provider Bidding (Task Provider)
 * [Use Case 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
 * [Use Case 05.03.01] # TO ADD
@@ -15,13 +15,13 @@
 * [Use Case 05.05.01] # TO ADD  
 * [Use Case 05.06.01] # TO ADD
 * [Use Case 05.07.01] # TO ADD 
-* [Use Case 6.01.01](#6.01.01) View my assigned task list (provider)
-* [Use Case 6.02.01](#6.02.01) View my assigned Task List (requester)  
-* [Use Case 6.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
-* [Use Case 7.01.01](#7.01.01) Change my task status (Done)  
-* [Use Case 7.02.01](#7.02.01)   Change my task status (Requested)  
-* [Use Case 8.01.01](#8.01.01)  Add task offline  
-* [Use Case 8.02.01](#8.02.01)  Edit task offline  
+* [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
+* [Use Case 06.02.01](#6.02.01) View my assigned Task List (requester)  
+* [Use Case 06.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
+* [Use Case 07.01.01](#7.01.01) Change my task status (Done)  
+* [Use Case 07.02.01](#7.02.01)   Change my task status (Requested)  
+* [Use Case 08.01.01](#8.01.01)  Add task offline  
+* [Use Case 08.02.01](#8.02.01)  Edit task offline  
 * [Use Case 09.01.01](#9.01.01) Adding Photographs 
 * [Use Case 09.02.01] # TO ADD  
 * [Use Case 09.03.01](#9.03.01) Photograph Size
