@@ -4,7 +4,7 @@ Welcome to the TheProfessionals wiki!
 ## Teams Members
 * Allison B - sewingpillows
 * Logan Y - LoganYue
-* 
+* Hailan X - HailanXyouknow
 
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/User-Stories)
