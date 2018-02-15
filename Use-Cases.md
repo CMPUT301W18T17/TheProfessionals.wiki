@@ -4,7 +4,7 @@
 * [Use Case 01.04.01] # TO ADD  
 * [Use Case 02.01.01] # TO ADD  
 * [Use Case 02.02.01] # TO ADD    
-* [Use Case 3.01.01](#6.01.01) Create a Profile
+* [Use Case 3.01.01](#3.01.01) Create a Profile
 * [Use Case 3.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.02.01.md) Edit Profile
 * [Use Case 3.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.03.01.md) Retrieve Contact Info  
 * [Use Case 4.01.01 & 4.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search  
@@ -31,7 +31,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="03.01.01">**03.01.01**</a>  |
+| ID |   <a name="3.01.01">**3.01.01**</a>  |
 | Name |Create a Profile  |
 | Participating Actors|Users|
 |Goal |Profile created for the user with contact information (email and phone)|
