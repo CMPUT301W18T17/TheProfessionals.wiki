@@ -24,7 +24,7 @@
 * [Use Case 8.02.01](#8.02.01)  Edit task offline  
 * [Use Case 09.01.01](#9.01.01) Adding Photographs 
 * [Use Case 09.02.01] # TO ADD  
-* [Use Case 09.03.01] # TO ADD 
+* [Use Case 09.03.01](#9.03.01) Photograph Size
 * [Use Case 10.01.01] # TO ADD  
 * [Use Case 10.02.01] # TO ADD  
 * [Use Case 10.03.01] # TO ADD
@@ -285,6 +285,19 @@
 |Basic Flow|1. User selects add photograph(s) option.<br/>2. System brings up user’s saved photographs.<br/>3. User selects photographs they want to display.<br/>4. System saves photographs as part of task.|
 |Alternative Flow||
 |Exception Flow|Access to photos not granted<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="9.03.01">**9.03.01**</a>  |
+| Name |Photo size|
+| Participating Actors|Sys admin|
+|Goal |All uploaded photographs under 65536 bytes in size|
+|Trigger |A Task requester adds photograph(s) (see US 09.01.01)|
+| Precondition |A task requester attempts to add photographs to a task|
+| Postcondition|Only photographs of specified size or under may be added|
+|Basic Flow|1. System receives photograph(s)<br/>2. If a photo is over the specified limit, do either:<br/>&nbsp;&nbsp;2.1 Save only the photos under specified size<br/>&nbsp;&nbsp;2.2 Return user to select photo page|
+|Alternative Flow||
+|Exception Flow||
 
 
 | TYPE | DESCRIPTION|
