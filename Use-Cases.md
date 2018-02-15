@@ -30,6 +30,9 @@
 * [Use Case 10.03.01] # TO ADD
 * [Use Case 11.01.01](#11.01.01) Block Task Provider
 * [Use Case 11.02.01](#11.02.01) Unblock Task Provider
+* [Use Case 11.03.01](#11.03.01) Edit Notification
+* [Use Case 11.04.01](#11.04.01) Review Notification 
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -205,4 +208,33 @@
 | Postcondition|The Blocked Task Provider is no longer listed as “Blocked”  |
 |Basic Flow|  1.  System presents user with action item in UI to unblock a user when looking at that task providers information.  <br/> 2. User selects “Unblock”  <br/>3. System present user with message that Task Provider is no longer blocked.  <br/>4. System updates UI for blocked Task Provider to indicate they are no longer blocked. |
 |Alternative Flow||
+|Exception Flow| |
+
+
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="11.03.01">**11.03.01**</a>  |
+| Name | Edit a Review |
+| Participating Actors|Task Requester|
+|Goal |For the task requester to edit their initial review of a Task Provider |
+|Trigger | User selects UI action item next to Task Provider user name on Details Task View of one of their Tasks that is in “Done” status.  |
+| Precondition |User has account, and user has a task in “Done” status with an existing review. |
+| Postcondition| User review is updated.    |
+|Basic Flow|  1.  System presents user with UI screen showing “Task Provider” user name, the Rating the user previously gave, and comment (if exists). There is also an action item the user can select to edit. <br/> 2. User clicks action item to edit. <br/> 3. User can input into the Comment field and adjust rating<br/> 4. User inputs text and edits rating. <br/> 5. User selects “Save” <br/>  6. System refreshes Review UI with new text edits and rating edits. |
+|Alternative Flow||
+|Exception Flow| |
+
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="11.04.01">**11.04.01**</a>  |
+| Name | Review Notification |
+| Participating Actors|Task Provider|
+|Goal |For the Task Provider to be notified of a new “Review” |
+|Trigger |A Task Requester updates/saves a review against the “Task Provider”|
+| Precondition |Task Provider was assigned to a Task, and that Task had been set to “Done” |
+| Postcondition|Task Requester is notified of Review.  |
+|Basic Flow| 1. System presents user with message indicating they have been reviewed. On the notice is a link to see the review.  <br/>2. User selects Link  <br/>3. System redirects user to their “Contact Information UI”. Displayed is their photo (if any), name, and contact info. As well there is an average rating, and at the top of their rating and comment section is a new rating and comment. |
+|Alternative Flow|  *Ignore Notification* <br/>2.1 User swipes notification aside. |
 |Exception Flow| |
