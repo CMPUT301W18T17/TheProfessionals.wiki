@@ -11,7 +11,7 @@
 * [Use Case 05.01.01](#05.01.01) Task Provider Bidding (Task Provider)
 * [Use Case 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
 * [Use Case 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
-* [Use Case 05.04.01] # TO ADD 
+* [Use Case 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
 * [Use Case 05.05.01] # TO ADD  
 * [Use Case 05.06.01] # TO ADD
 * [Use Case 05.07.01] # TO ADD 
