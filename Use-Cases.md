@@ -3,7 +3,7 @@
 * [Use Case 01.03.01](#1.03.01) Edit a task
 * [Use Case 01.04.01](#1.04.01) Delete a task  
 * [Use Case 02.01.01](#2.01.01) Set Task Status
-* [Use Case 02.02.01] # TO ADD    
+* [Use Case 02.02.01](#2.02.01) Task Status   
 * [Use Case 3.01.01](#3.01.01) Create a Profile
 * [Use Case 3.02.01](#3.02.01) Edit Profile
 * [Use Case 3.03.01](#3.03.01) Retrieve Contact Info  
@@ -97,6 +97,19 @@
 |Basic Flow|A. Task Creation<br/>Upon creating a task, it’s status is automatically set to requested<br/>B. Task Bid<br/>On first task bid, task status is set to bidded by system <br/>c. Task assigned<br/>When a task requester accepts a bid on a task, the system sets the task status to assigned<br/>D. Task Done<br/>When an assigned task is completed, the task requester can set the task status to done|
 |Alternative Flow|E. Task not completed<br/>If an assigned task is not completed, the task requester may set the status to requested (see US 07.02.01)|
 |Exception Flow||
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="2.02.01">**2.02.01**</a>  |
+| Name |Task status|
+| Participating Actors|Task Requester or Task Provider|
+|Goal |Display task: title, description, status, and lowest bid so far (if any).|
+|Trigger |User selects a posted task (see Searching use cases)|
+| Precondition |Task is created|
+| Postcondition|System displays the current status of the task|
+|Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>     2.1Title<br/>     2.2 Description<br/>     2.3 Status<br/>2.4     Lowest Bit (if any)|
+|Alternative Flow||
+|Exception Flow|Deleted task<br/>2.1 Task has been deleted in which case the user will be notified and returned to their previous page|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
