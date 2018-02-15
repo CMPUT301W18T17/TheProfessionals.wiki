@@ -251,7 +251,7 @@
 | Name | Change my task status|
 | Participating Actors|Task Requester|
 |Goal |For the task status to be set to “Done” |
-|Trigger | User selects “Task” in view from 6.01.02 (View my assigned tasks) |
+|Trigger | User selects “Task” in view from [6.01.02](6.01.01) (View my assigned tasks) |
 | Precondition |User has account. (User does not have to have assigned tasks)|
 | Postcondition|The task selected will now be set with status “Done”    |
 |Basic Flow| 1.  User will select task from list of tasks in US 06.01.01   <br/> 2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status”  <br/> 3.  User will initiate action item next to Status  <br/> 4.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Done”  <br/> 5.  System will change status of Task and present details in view mode. |
@@ -269,7 +269,7 @@
 |Trigger | User follows prompt of “Edit Task” in US 01.03.011 |
 | Precondition |User has account and is currently offline |
 | Postcondition|While offline - A task will be created/stored locally When online - task will be synced with db and updated.|
-|Basic Flow|   1. System presents user with flow from US 01.01.01  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
+|Basic Flow|   1. System presents user with flow from [US 01.01.01](#1.01.01)  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data   <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
 
