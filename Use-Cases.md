@@ -1,5 +1,5 @@
 * [Use Case 01.01.01](#1.01.01) Create a task 
-* [Use Case 01.02.01]
+* [Use Case 01.02.01](#1.02.01) View Created Tasks
 * [Use Case 01.02.01] # TO ADD  
 * [Use Case 01.03.01] # TO ADD
 * [Use Case 01.04.01] # TO ADD  
@@ -47,6 +47,18 @@
 |Alternative Flow|2.1 Task requester clicks “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
 |Exception Flow|Essential field exception:<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.02.01">**1.02.01**</a>  |
+| Name |View Created Tasks|
+| Participating Actors|Task Requestor.|
+|Goal |Display list of task requestor’s posted task requests.|
+|Trigger |Task requester selects "View my Tasks option(button).|
+| Precondition |None|
+| Postcondition|App displays all task requests posted by the requester.<br/>(titles and statuses)|
+|Basic Flow|1. Task requester requests list of tasks.<br/>2. System displays list of tasks created by requester.|
+|Alternative Flow|Edit Task<br/>2.1 Task requester selects a previously <br/>made task and is sent to an edit page (see US 01.03.01)<br/>2.1 Create Task<br/>task requester selects create task and is sent to a task creation<br>/page (see US 01.01.01)|
+|Exception Flow|No created tasks<br/>2.1 Task requester does not have any posted task requests<br/>2.2 System displays a message stating that the user does not have<br/>any created tasks|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
