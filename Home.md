@@ -7,7 +7,7 @@ Welcome to the TheProfessionals wiki!
 * Hailan X - HailanXyouknow
 
 Project Part 2 Deliverables
-* [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/User-Stories)
+* [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases)
 * User Interface Mockup and Storyboard # TO ADD  
 * Release Planning  # To ADD  
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Terms--and-Copyright-Notice)
