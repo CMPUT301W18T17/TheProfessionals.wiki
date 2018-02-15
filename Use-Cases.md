@@ -1,6 +1,5 @@
 * [Use Case 01.01.01](#1.01.01) Create a task 
-* [Use Case 01.02.01](#1.02.01) View Created Tasks
-* [Use Case 01.02.01] # TO ADD  
+* [Use Case 01.02.01](#1.02.01) View Created Tasks 
 * [Use Case 01.03.01] # TO ADD
 * [Use Case 01.04.01] # TO ADD  
 * [Use Case 02.01.01] # TO ADD  
