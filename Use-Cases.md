@@ -31,6 +31,19 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
+| ID |   <a name="03.01.01">**03.01.01**</a>  |
+| Name |Create a Profile  |
+| Participating Actors|Users|
+|Goal |Profile created for the user with contact information (email and phone)|
+|Trigger | Clicked on "Sign Up” button|
+| Precondition |User has a name, an username and contact information (email and phone) |
+| Postcondition|An account is made for user with an unique user name and contact information in place.|
+|Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, mailing address and phone) <br/>2. User fills in real name, user name, email and phone. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created, and, directs user to the main menu with the user already logged in into this specific account. |
+|Alternative Flow|*User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email, mailing address and phone. <br/>1.1. User press “Cancel” button <br/>1.2. System brings user back to main login page|
+|Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/>3.1. System highlights any essential field that is left blank or in wrong format <br/>3.2. User fills out info and goes back to step 3 <br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/>3.1. System highlights username field and informs user that the username chosen is not available<br/>3.2. User picks a username and goes back to step 3 |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**6.01.01**</a>  |
 | Name | View my assigned task list (provider)  |
 | Participating Actors| |Task Provider|
@@ -68,4 +81,3 @@
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
-
