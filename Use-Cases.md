@@ -4,7 +4,7 @@
 * [Use Case 01.04.01] # TO ADD  
 * [Use Case 02.01.01] # TO ADD  
 * [Use Case 02.02.01] # TO ADD    
-* [Use Case 3.01.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.01.01.md) Create a Profile
+* [Use Case 3.01.01](#6.01.01) Create a Profile
 * [Use Case 3.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.02.01.md) Edit Profile
 * [Use Case 3.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.03.01.md) Retrieve Contact Info  
 * [Use Case 4.01.01 & 4.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search  
@@ -68,5 +68,4 @@
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
-
 
