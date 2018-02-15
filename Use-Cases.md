@@ -22,7 +22,7 @@
 * [Use Case 7.02.01](#7.02.01)   Change my task status (Requested)  
 * [Use Case 8.01.01](#8.01.01)  Add task offline  
 * [Use Case 8.02.01](#8.02.01)  Edit task offline  
-* [Use Case 09.01.01] # TO ADD  
+* [Use Case 09.01.01](#9.01.01) Adding Photographs 
 * [Use Case 09.02.01] # TO ADD  
 * [Use Case 09.03.01] # TO ADD 
 * [Use Case 10.01.01] # TO ADD  
@@ -272,6 +272,20 @@
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="9.01.01">**9.01.01**</a>  |
+| Name |Adding Photographs|
+| Participating Actors|Task Requester|
+|Goal |Allow the task requester to attach photographs to one of their tasks|
+|Trigger |1. On creation (see US 01.01.01 task creation)<br/>2. On edit (see US 02.01.01)|
+| Precondition |Task requester is creating or editing a task(see 01.01.01 or 01.03.01)|
+| Postcondition|System saves pictures as part of additional details|
+|Basic Flow|1. User selects add photograph(s) option.<br/>2. System brings up user’s saved photographs.<br/>3. User selects photographs they want to display.<br/>4. System saves photographs as part of task.|
+|Alternative Flow||
+|Exception Flow|Access to photos not granted<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
+
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
