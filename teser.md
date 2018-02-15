@@ -1,14 +1,15 @@
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
-| ID |   <a name="6.02.01">**6.02.01**</a>  |
-| Name | Task Requester |
+| ID |   <a name="11.01.01">**11.01.01**</a>  |
+| Name | Block Task Provider |
 | Participating Actors|Task Requester|
-|Goal |For the task status to be set to “Requested” and reopen it for bidding. |
-|Trigger | User selects “Task” in view from 6.01.02 (View my assigned tasks)|
-| Precondition |User has account. (User does not have to have assigned tasks)|
-| Postcondition|The task selected will now be set with status “Requested” and open for bidding.    |
-|Basic Flow|  1.  User will select task from list of tasks in US 06.01.01 <br/>2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status” <br/>3.  User will initiate action item next to Status. <br/>4.  System presents drop down with options of “Done”, “Requested” <br/>4.  User selects “Requested” <br/>5.  System will change status of Task and present details in view mode.  |
+|Goal |For a Task Provider to be blacklisted by action of the Task Requester and be unable to bid on any projects related to that Task Requester.  |
+|Trigger | User selects “Block” on UI showing Task Requestors Info. |
+| Precondition |User has account|
+| Postcondition|The Blocked Task Provider is listed as “Blocked” for that Task Requester    |
+|Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. 
+ |
 |Alternative Flow||
 |Exception Flow| |
 
