@@ -12,7 +12,7 @@
 * [Use Case 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
 * [Use Case 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
 * [Use Case 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
-* [Use Case 05.05.01] # TO ADD  
+* [Use Case 05.05.01](#05.05.01)View Bids On One Task (Task Requester)
 * [Use Case 05.06.01] # TO ADD
 * [Use Case 05.07.01] # TO ADD 
 * [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
@@ -215,6 +215,19 @@
 |Basic Flow| 1. User clicks “View my bidded tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| If the user does not have any bidded tasks, the user will see a window with “You currently do not have any bidded tasks”. |
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.05.01">**05.05.01**</a>  |
+| Name | View Bids On One Task |
+| Participating Actors| Task Requester |
+|Goal |User can view a list of bids on one task|
+|Trigger | User choose a task from bided tasks list |
+| Precondition | User need to have at least one task in bidded status|
+| Postcondition| If succeed, the user can see the bids on that task |
+|Basic Flow| 1. User click a valid task <br/>2. User see task title, task description, task location on map, profile picture, task status and a list of bids on that task with the bidder’s username and monetary account.<br/>|
+|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Exception Flow| |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
