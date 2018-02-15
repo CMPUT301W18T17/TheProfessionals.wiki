@@ -10,7 +10,7 @@
 * [Use Case 04.01.01 & 04.02.01 (combined)](#4.01.01&4.02.01) Search  
 * [Use Case 05.01.01](#05.01.01) Task Provider Bidding (Task Provider)
 * [Use Case 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
-* [Use Case 05.03.01] # TO ADD
+* [Use Case 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
 * [Use Case 05.04.01] # TO ADD 
 * [Use Case 05.05.01] # TO ADD  
 * [Use Case 05.06.01] # TO ADD
@@ -189,6 +189,19 @@
 |Basic Flow| 1. User clicks a view my tasks button <br/>2. System pick and display the user’s valid bidded tasks(whatever the bid is got refused by the requester or not and task with “requested” status will show up in the list first then those “bidded” ones), each with its title, requester username, status, lowest bid so far, and the user’s bid. <br/> &nbsp;&nbsp; 2.1. If the user clicks one of the tasks in the list, a detailed description with the task’s title, description, location on the map, status, task requester username, task requester profile, lowest bid so far, and the user’s bid will show up. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.1 If the bid did not get refused by the requester, there will be a “cancel” button, so the provider can cancel the bidding and the requester will be informed(Before the requester accepts it). <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.2. If the user’s bid is not the lowest, the user will be notified(the lowest bid will be displayed in red, send a notification etc.) and the user is allowed to change the monetary amount. <br/> &nbsp;&nbsp; 2.2. If the bid is refused by the requester and the task is still valid, there will be a “bid again” button <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.2.1. If the user clicks that button, the app will promote the user to enter a monetary amount. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.2.2. After user finished enter, <br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.2.1. If the user clicked the “place bid” button and the input value is valid, then post it <br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.2.2. If the user clicks the go back button, then go back to previous windows <br/>|
 |Alternative Flow| 1. User can choose how to sort those tasks(By name, date, price…) |
 |Exception Flow| 1. If the user does not have any bidded task(on failure), a “You currently do not have any valid tasks.” message will be displayed in a new window. <br/> 2. If the user input value is not convertible to a number, abandon it and prompts the user to enter a new value<br/>|
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.03.01">**05.03.01**</a>  |
+| Name | Notification of Bidding|
+| Participating Actors| Task Requester|
+|Goal |If any task provider makes a bidding on any of the user’s task, the user will be notified.|
+|Trigger | Any of the user’s task be bidded. |
+| Precondition | 1. The user has at least one valid(can be bidded on) task.<br/> 2. A task provider bidded on that task.<br/> |
+| Postcondition| |
+|Basic Flow| 1. The user will be notified after a task provider makes bidding <br/>2. There will be three options for the user: <br/> &nbsp;&nbsp; 2.1. The user can click a “OK” option to close the notification dialog box and make decision later <br/> &nbsp;&nbsp; 2.2. The user can click a “Confirm” option to accept the bid directly (this will lead to the task’s status change to “assigned”).<br/> &nbsp;&nbsp; 2.3. The user can click a “Decline” option to decline the bid directly(if there is no other bidding, the task’s status will be change to “requested”)<br/>|
+|Alternative Flow| |
+|Exception Flow| |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
