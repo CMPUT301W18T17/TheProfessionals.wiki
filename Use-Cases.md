@@ -66,7 +66,7 @@
 |Trigger | User clicks on another user’s profile picture or name and selects “Contact Info”.|
 | Precondition |Another username is shown to current user |
 | Postcondition|User sees another user’s contact info.|
-|Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects “Done” <br/> 3. System brings user back to original view |
+|Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects back button. <br/> 3. System brings user back to original view |
 |Alternative Flow| |
 |Exception Flow| |
 
