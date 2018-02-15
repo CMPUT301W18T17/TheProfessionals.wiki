@@ -5,8 +5,8 @@
 * [Use Case 02.01.01] # TO ADD  
 * [Use Case 02.02.01] # TO ADD    
 * [Use Case 3.01.01](#3.01.01) Create a Profile
-* [Use Case 3.02.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.02.01.md) Edit Profile
-* [Use Case 3.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2003.03.01.md) Retrieve Contact Info  
+* [Use Case 3.02.01](#3.02.01) Edit Profile
+* [Use Case 3.03.01](#3.03.01) Retrieve Contact Info  
 * [Use Case 4.01.01 & 4.02.01 (combined)](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2004.01.01%20%26%20US%2004.02.01.md) Search  
 * [Use Case 05.01.01] # TO ADD  
 * [Use Case 05.02.01] # TO ADD  
@@ -43,6 +43,32 @@
 |Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, mailing address and phone) <br/>2. User fills in real name, user name, email and phone. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created, and, directs user to the main menu with the user already logged in into this specific account. |
 |Alternative Flow|*User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email, mailing address and phone. <br/>1.1. User press “Cancel” button <br/>1.2. System brings user back to main login page|
 |Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/>3.1. System highlights any essential field that is left blank or in wrong format <br/>3.2. User fills out info and goes back to step 3 <br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/>3.1. System highlights username field and informs user that the username chosen is not available<br/>3.2. User picks a username and goes back to step 3 |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="3.02.01">**3.02.01**</a>  |
+| Name |Edit Profile|
+| Participating Actors|Users|
+|Goal |Contact info is updated for this specific user.|
+|Trigger | User selected the option “Edit Profile”|
+| Precondition |User has logged into his/her account and has contact information. |
+| Postcondition|User’s account’s contact information is updated|
+|Basic Flow|  1. System provides space for contact info (email, mailing address. Phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User clicks “SAVE” button <br/>4. System notifies user about the updated user information and directs user back to main page  |
+|Alternative Flow||
+|Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/>3.1. System highlights any field that is empty or in the wrong format <br/>3.2. User edits info and goes back to step 3|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="3.03.01">**3.03.01**</a>  |
+| Name |Retrieve Contact Info of Shown Username|
+| Participating Actors|Users|
+|Goal |Retrieve contact information of another user|
+|Trigger | User clicks on another user’s profile picture or name and selects “Contact Info”.|
+| Precondition |Another username is shown to current user |
+| Postcondition|User sees another user’s contact info.|
+|Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects “Done” <br/> 3. System brings user back to original view |
+|Alternative Flow| |
+|Exception Flow| |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
