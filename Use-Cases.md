@@ -28,6 +28,8 @@
 * [Use Case 10.01.01] # TO ADD  
 * [Use Case 10.02.01] # TO ADD  
 * [Use Case 10.03.01] # TO ADD
+* [Use Case 11.01.01](#11.01.01) Block Task Provider
+* [Use Case 11.02.01](#11.02.01) Unblock Task Provider
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -139,3 +141,30 @@
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="11.01.01">**11.01.01**</a>  |
+| Name | Block Task Provider |
+| Participating Actors|Task Requester|
+|Goal |For a Task Provider to be blacklisted by action of the Task Requester and be unable to bid on any projects related to that Task Requester.  |
+|Trigger | User selects “Block” on UI showing Task Requestors Info. |
+| Precondition |User has account|
+| Postcondition|The Blocked Task Provider is listed as “Blocked” for that Task Requester    |
+|Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. |
+|Alternative Flow||
+|Exception Flow| |
+
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="11.02.01">**11.02.01**</a>  |
+| Name | Unblock Task Provider |
+| Participating Actors|Task Requester|
+|Goal |For a Task Provider to remove the block against a Task provider  |
+|Trigger |User selects “Unblock” on UI showing Task Requestors Info. |
+| Precondition |User has account and task provider has been previously blocked|
+| Postcondition|The Blocked Task Provider is no longer listed as “Blocked”  |
+|Basic Flow|  1.  System presents user with action item in UI to unblock a user when looking at that task providers information.  <br/> 2. User selects “Unblock”  <br/>3. System present user with message that Task Provider is no longer blocked.  <br/>4. System updates UI for blocked Task Provider to indicate they are no longer blocked. |
+|Alternative Flow||
+|Exception Flow| |
