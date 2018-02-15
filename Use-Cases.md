@@ -1,7 +1,7 @@
 * [Use Case 01.01.01](#1.01.01) Create a task 
 * [Use Case 01.02.01](#1.02.01) View Created Tasks 
 * [Use Case 01.03.01](#1.03.01) Edit a task
-* [Use Case 01.04.01] # TO ADD  
+* [Use Case 01.04.01](#1.04.01) Delete a task  
 * [Use Case 02.01.01] # TO ADD  
 * [Use Case 02.02.01] # TO ADD    
 * [Use Case 3.01.01](#3.01.01) Create a Profile
@@ -84,6 +84,20 @@
 |Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>     3.1 Title<br/>     3.2 Description<br/>     3.3 Picture<br/>     3.4 Location<br/>     3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
 |Alternative Flow|Task deletion (01.04.01)<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
 |Exception Flow|Task not editable<br/>1.1 The system notifies the user that they are unable to edit the task.|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.04.01">**1.04.01**</a>  |
+| Name |Task Deletion|
+| Participating Actors|Task Requester, Task Bidder|
+|Goal |Delete a created task and notify all bidders	|
+|Trigger |Task Requester selects the “Delete Task” option from the edit task page (01.03.01)|
+| Precondition |Task Requester is on the edit task page and the status is not set to “assigned”|
+| Postcondition|Task is deleted and all bidders are notified|
+|Basic Flow|1. System sends a message to all users who have bid on the task.<br/>2. System deletes task.<br/>Task requester is returned to the task view page(01.01.01).|
+|Alternative Flow||
+|Exception Flow||
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
