@@ -8,8 +8,7 @@
 |Trigger | User selects “Block” on UI showing Task Requestors Info. |
 | Precondition |User has account|
 | Postcondition|The Blocked Task Provider is listed as “Blocked” for that Task Requester    |
-|Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. 
- |
+|Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. |
 |Alternative Flow||
 |Exception Flow| |
 
