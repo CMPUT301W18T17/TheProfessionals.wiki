@@ -7,7 +7,7 @@
 * [Use Case 3.01.01](#3.01.01) Create a Profile
 * [Use Case 3.02.01](#3.02.01) Edit Profile
 * [Use Case 3.03.01](#3.03.01) Retrieve Contact Info  
-* [Use Case 4.01.01 & 4.02.01 (combined)](#4.01.01&4.0201) Search  
+* [Use Case 4.01.01 & 4.02.01 (combined)](#4.01.01&4.02.01) Search  
 * [Use Case 05.01.01] # TO ADD  
 * [Use Case 05.02.01] # TO ADD  
 * [Use Case 05.03.01] # TO ADD
