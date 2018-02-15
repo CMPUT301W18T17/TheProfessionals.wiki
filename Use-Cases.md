@@ -13,7 +13,7 @@
 * [Use Case 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
 * [Use Case 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
 * [Use Case 05.05.01](#05.05.01)View Bids On One Task (Task Requester)
-* [Use Case 05.06.01] # TO ADD
+* [Use Case 05.06.01](#05.06.01)Accept Bid (Task Requester)
 * [Use Case 05.07.01] # TO ADD 
 * [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
 * [Use Case 06.02.01](#6.02.01) View my assigned Task List (requester)  
@@ -226,6 +226,19 @@
 | Precondition | User need to have at least one task in bidded status|
 | Postcondition| If succeed, the user can see the bids on that task |
 |Basic Flow| 1. User click a valid task <br/>2. User see task title, task description, task location on map, profile picture, task status and a list of bids on that task with the bidder’s username and monetary account.<br/>|
+|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Exception Flow| |
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.06.01">**05.06.01**</a>  |
+| Name | Accept Bid |
+| Participating Actors| Task Requester |
+|Goal | User can accept a bid |
+|Trigger | User clicks an “Accept” button on the US 05.05.01 bid list |
+| Precondition | |
+| Postcondition| If succeed, the user can accept a bid, the system will automatically send the task provider a notification, delete other bids and set the task’s status to assigned. |
+|Basic Flow| The user click “Accept” option, the bid get accepted.|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| |
 
