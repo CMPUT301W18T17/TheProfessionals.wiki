@@ -2,7 +2,7 @@
 * [Use Case 01.02.01](#1.02.01) View Created Tasks 
 * [Use Case 01.03.01](#1.03.01) Edit a task
 * [Use Case 01.04.01](#1.04.01) Delete a task  
-* [Use Case 02.01.01] # TO ADD  
+* [Use Case 02.01.01](#2.01.01) Set Task Status
 * [Use Case 02.02.01] # TO ADD    
 * [Use Case 3.01.01](#3.01.01) Create a Profile
 * [Use Case 3.02.01](#3.02.01) Edit Profile
@@ -61,19 +61,6 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="3.01.01">**3.01.01**</a>  |
-| Name |Create a Profile  |
-| Participating Actors|Users|
-|Goal |Profile created for the user with contact information (email and phone)|
-|Trigger | Clicked on "Sign Up” button|
-| Precondition |User has a name, an username and contact information (email and phone) |
-| Postcondition|An account is made for user with an unique user name and contact information in place.|
-|Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
-|Alternative Flow|*User Does Not Select a Photo*<br/>2. User fills in real name, user name, email and phone. However, no photo is selected.  <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a default photo.  <br/><br/> *User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email and phone. <br/> 2. User press “Cancel” button <br/> 3. System brings user back to main login page|
-|Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
-
-| TYPE | DESCRIPTION|
-| ------------- |---------------------------------------------------------|
 | ID |   <a name="1.03.01">**1.03.01**</a>  |
 | Name |Edit Created Task|
 | Participating Actors|Task Requester|
@@ -98,6 +85,31 @@
 |Alternative Flow||
 |Exception Flow||
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="2.01.01">**2.01.01**</a>  |
+| Name |Set Task Status|
+| Participating Actors|Task requester or task provider|
+|Goal |Display the current status of a task|
+|Trigger |1. Task creation (see 01.01.01 create task)<br/>2. Task bid (see US 05.01.01)<br/>3. Task assigned (see US 06.01.01)<br/>4. Task done (see US 07.01.01)|
+| Precondition ||
+| Postcondition|Task status is updated based on actions taken upon it|
+|Basic Flow|A. Task Creation<br/>Upon creating a task, it’s status is automatically set to requested<br/>B. Task Bid<br/>On first task bid, task status is set to bidded by system <br/>c. Task assigned<br/>When a task requester accepts a bid on a task, the system sets the task status to assigned<br/>D. Task Done<br/>When an assigned task is completed, the task requester can set the task status to done|
+|Alternative Flow|E. Task not completed<br/>If an assigned task is not completed, the task requester may set the status to requested (see US 07.02.01)|
+|Exception Flow||
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="3.01.01">**3.01.01**</a>  |
+| Name |Create a Profile  |
+| Participating Actors|Users|
+|Goal |Profile created for the user with contact information (email and phone)|
+|Trigger | Clicked on "Sign Up” button|
+| Precondition |User has a name, an username and contact information (email and phone) |
+| Postcondition|An account is made for user with an unique user name and contact information in place.|
+|Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
+|Alternative Flow|*User Does Not Select a Photo*<br/>2. User fills in real name, user name, email and phone. However, no photo is selected.  <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a default photo.  <br/><br/> *User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email and phone. <br/> 2. User press “Cancel” button <br/> 3. System brings user back to main login page|
+|Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
