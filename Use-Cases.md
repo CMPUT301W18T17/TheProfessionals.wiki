@@ -1,6 +1,6 @@
 * [Use Case 01.01.01](#1.01.01) Create a task 
 * [Use Case 01.02.01](#1.02.01) View Created Tasks 
-* [Use Case 01.03.01] # TO ADD
+* [Use Case 01.03.01](#1.03.01) Edit a task
 * [Use Case 01.04.01] # TO ADD  
 * [Use Case 02.01.01] # TO ADD  
 * [Use Case 02.02.01] # TO ADD    
@@ -71,6 +71,19 @@
 |Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
 |Alternative Flow|*User Does Not Select a Photo*<br/>2. User fills in real name, user name, email and phone. However, no photo is selected.  <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a default photo.  <br/><br/> *User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email and phone. <br/> 2. User press “Cancel” button <br/> 3. System brings user back to main login page|
 |Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.03.01">**1.03.01**</a>  |
+| Name |Edit Created Task|
+| Participating Actors|Task Requester|
+|Goal |Allow Task requester to edit and save new information about task|
+|Trigger |Task Requester selects a task from their task view page (see 01.02.01)|
+| Precondition |Task requester has a task request to edit.<br/>This task may not be assigned or done.|
+| Postcondition|System saves changes to the task requestor’s task and<br/>returns them to task view page|
+|Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>     3.1 Title<br/>     3.2 Description<br/>     3.3 Picture<br/>     3.4 Location<br/>     3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
+|Alternative Flow|Task deletion (01.04.01)<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
+|Exception Flow|Task not editable<br/>1.1 The system notifies the user that they are unable to edit the task.|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
