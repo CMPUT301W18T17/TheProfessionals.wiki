@@ -14,7 +14,7 @@
 * [Use Case 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
 * [Use Case 05.05.01](#05.05.01)View Bids On One Task (Task Requester)
 * [Use Case 05.06.01](#05.06.01)Accept Bid (Task Requester)
-* [Use Case 05.07.01] # TO ADD 
+* [Use Case 05.07.01](#05.07.01)Decline Bid (Task Requester)
 * [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
 * [Use Case 06.02.01](#6.02.01) View my assigned Task List (requester)  
 * [Use Case 06.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
@@ -238,8 +238,21 @@
 |Trigger | User clicks an “Accept” button on the US 05.05.01 bid list |
 | Precondition | |
 | Postcondition| If succeed, the user can accept a bid, the system will automatically send the task provider a notification, delete other bids and set the task’s status to assigned. |
-|Basic Flow| The user click “Accept” option, the bid get accepted.|
+|Basic Flow| The user clicks “Accept” option, the bid gets accepted.|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Exception Flow| |
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="05.07.01">**05.07.01**</a>  |
+| Name | Decline Bid |
+| Participating Actors| Task Requester |
+|Goal | User can decline a bid |
+|Trigger | The user can click a decline button on the bids list |
+| Precondition | |
+| Postcondition|1. If succeed, the user can decline a bid, the system will automatically delete the bids from the user’s bid list and send the task provider a notification. <br/> 2. If that is the only bid of the task, then the task’s status will be set to “requested” and the task will be removed from the bidded tasks list. <br/>|
+|Basic Flow| The user click “Decline” option, the bid get declined. |
+|Alternative Flow| The user clicks cancel, the user will go back to the bids list |
 |Exception Flow| |
 
 | TYPE | DESCRIPTION|
