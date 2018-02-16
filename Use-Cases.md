@@ -1,4 +1,6 @@
 * [Use Case 01.01.01](#1.01.01) Create a task 
+* [Use Case 01.01.02](#01.01.02) Max Task Title Validation
+* [Use Case 01.01.03](#01.01.03) Max Task Description Validation
 * [Use Case 01.02.01](#1.02.01) View Created Tasks 
 * [Use Case 01.03.01](#1.03.01) Edit a task
 * [Use Case 01.04.01](#1.04.01) Delete a task  
@@ -47,6 +49,32 @@
 |Basic Flow|1. System provides space for task requester to enter <br/>“Title”, “Description”, “Location”, “Date”  and UI to add a photo. <br/>2. Task requester enters Title, Description, Location, and Date.<br/>3. Task requester selects “Add Task” button.<br/>4. System notifies task requester that Task is successfully created <br/>and task requester is redirected back to Task List view|
 |Alternative Flow|2.1 Task requester clicks “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
 |Exception Flow|*Essential field exception:*<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="01.01.02">**01.01.02**</a>  |
+| Name | Max Task Title Validation |
+| Participating Actors|Task Requester|
+|Goal | The Task title should be at most 30 characters long. |
+|Trigger | User enters more than 30 characters while editing or adding a task. |
+| Precondition |User has account and is either editing an existing task or adding a new task.|
+| Postcondition|The Task title is at most 30 characters long.   |
+|Basic Flow|  1. System presents title field helper that tells user of character limit <br/> 2. User is inputting text and is just about to input the 31st character <br/>3. System does not allow user to input the 31st char by not allowing any keyboard input to reflect on the screen. |
+|Alternative Flow||
+|Exception Flow| |
+
+| TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="01.01.03">**01.01.03**</a>  |
+| Name | Max Task Description Validation |
+| Participating Actors|Task Requester|
+|Goal | The Task Description should be at most 300 characters long. |
+|Trigger | User enters more than 300 characters while editing or adding a task. |
+| Precondition |User has account and is either editing an existing task or adding a new task.|
+| Postcondition|The Task title is at most 300 characters long.   |
+|Basic Flow|  1. System presents description field helper that tells user of character limit <br/> 2. User is inputting text and is just about to input the 301st character <br/>3. System does not allow user to input the 301st char by not allowing any keyboard input to reflect on the screen. |
+|Alternative Flow||
+|Exception Flow| |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
