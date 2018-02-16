@@ -394,6 +394,20 @@
 |Exception Flow|Access to photos not granted<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
 
 | TYPE | DESCRIPTION|
+| ------------------  |---------------------------------------------------------|
+| ID |   <a name="9.02.01">**9.02.01**</a>  |
+| Name | View Attached Photographs|
+| Participating Actors|Task Requester or Task Provider|
+|Goal |Allow the task requester or the task provider to view any attached photograph for a task.|
+|Trigger | The task requester or the task provider click on the photograph attached to the task. |
+| Precondition | The task requester has attached photographs to the task.|
+| Postcondition| |
+|Basic Flow|  1.User click the on the photograph on the detailed Task UI 
+ <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. <br/> 3.User can click the return button which located at the top left corner to return to the previous page (provider view Task/requester view Task). |
+|Alternative Flow| |
+|Exception Flow|If there is no photograph for this task there will be no reaction by clicking the blank photo field since it was optional when task Requester create a task.|
+
+| TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="9.03.01">**9.03.01**</a>  |
 | Name |Photo size|
@@ -406,6 +420,47 @@
 |Alternative Flow||
 |Exception Flow||
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.03.01">**10.03.01**</a>  |
+| Name |Adding Location|
+| Participating Actors|The Task Requester|
+|Goal |Allow Task Requester to specify a geo location to one of their tasks|
+|Trigger |1. On creation (see US 01.01.01 task creation--- Basic flow 2)<br/> 2.On edit (see US 02.01.01 --- Basic flow 3.4)|
+| Precondition |User is trying to create a new task or to edit a exist task.|
+| Postcondition|System saves the location as part of additional details.|
+|Basic Flow|1. User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.
+<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.Finally after system recognize and save the information of location, it will show the detail of the location on the mini-map.|
+|Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
+|Exception Flow|Here if the user enter an invalid location in the blank, then the interface will pop a message “Address not found ” as a reminder.|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.02.01">**10.02.01**</a>  |
+| Name |View the location of the task|
+| Participating Actors|Task requester or Task provider|
+|Goal |Allow the task requester or provider to check the location of the task in a new interface.|
+|Trigger |Click on the map when viewing a task.|
+| Precondition |The user is currently viewing a task.|
+| Postcondition||
+|Basic Flow|1. User click the on the map on the view page.<br/>2. The user interface change from provider view Task/requester view Task to provider view Task Location/requester view Task Location which only display the task title, the map which shows the location graphically and a textual location address.<br/>3.User can click the return button which located at the top left corner to return to the provider view Task/requester view Task.|
+|Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
+|Exception Flow|If there is no information of the location for this task then there will be no informations will be shown in this interface(provider view Task Location/requester view Task Location) except the title of the task since it was optional when task Requester create a task.|
+
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.03.01">**10.03.01**</a>  |
+| Name |Showing all the task nearby|
+| Participating Actors|The task provider|
+|Goal |To show all the task nearby the task provider within 5 km|
+|Trigger |Click the location icon which located at the bottom line|
+| Precondition ||
+| Postcondition|Save the change if the task provider place bid to a requested task or place bid to a bided task|
+|Basic Flow|1. After the task provider entered this interface, the map will show all the task within 5km by the center of user’s current location.<br/>2. User can select a task by click on it in the map and it will change the interface to the information of the task.<br/>3.Now user can place bid to an requested task or add bid to an bidded task.<br/>4.Finally user click place bid to save the change.<br/>5.Click on the top-right button to back to the Provider Task Map.<br/>6.The user can select a another task to do again from step 2 or click the top-right button to back to the previous page.|
+|Alternative Flow||
+|Exception Flow|Since we can click the location icon which located at the bottom line, if we try to change some information in the previous page and we didn’t save it, this may cause some problems of losing data.|
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
