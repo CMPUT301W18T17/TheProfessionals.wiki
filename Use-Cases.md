@@ -402,8 +402,7 @@
 |Trigger | The task requester or the task provider click on the photograph attached to the task. |
 | Precondition | The task requester has attached photographs to the task.|
 | Postcondition| |
-|Basic Flow|  1.User click the on the photograph on the detailed Task UI 
- <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. <br/> 3.User can click the return button which located at the top left corner to return to the previous page (provider view Task/requester view Task). |
+|Basic Flow|  1.User click the on the photograph on the detailed Task UI <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. <br/> 3.User can click the return button which located at the top left corner to return to the previous page (provider view Task/requester view Task). |
 |Alternative Flow| |
 |Exception Flow|If there is no photograph for this task there will be no reaction by clicking the blank photo field since it was optional when task Requester create a task.|
 
@@ -429,8 +428,7 @@
 |Trigger |1. On creation (see US 01.01.01 task creation--- Basic flow 2)<br/> 2.On edit (see US 02.01.01 --- Basic flow 3.4)|
 | Precondition |User is trying to create a new task or to edit a exist task.|
 | Postcondition|System saves the location as part of additional details.|
-|Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.
-<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.Finally after system recognize and save the information of location, it will show the detail of the location on the mini-map.|
+|Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.Finally after system recognize and save the information of location, it will show the detail of the location on the mini-map.|
 |Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
 |Exception Flow|Here if the user enter an invalid location in the blank, then the interface will pop a message “Address not found ” as a reminder.|
 
