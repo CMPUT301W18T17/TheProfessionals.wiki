@@ -2,9 +2,40 @@
 Look in /TheProfessionals/Docs/Mockup PNGs/ for high quality versions, or view the images in a new tab.
 
 <img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Edit%20User%20Profile.png" width="250"> 
-
 <img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Login%20Screen.png" width="250"> 
-
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/My%20User%20Profile.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Other%20User%20Profile.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Assigned%20List%20(one%20task).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Main%20Interface%20(no%20tasks).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Main%20Interface%20(one%20task).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Search%20Results%20(one%20result).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Search%20Tasks.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Task%20Map%20(no%20tasks).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20Task%20Map%20(one%20task).png" width="250"> 
+<img src="(https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20(assigned).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20(bidded).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20(my%20bid).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20(requested).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20Location.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Provider%20View%20Task%20Photo.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Accept%20Bid.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Add%20Task.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Assigned%20Task%20List%20(one%20task).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Bidded%20Task%20List%20(one%20task).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Delete%20Bid.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Delete%20Task.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Edit%20Task.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Interface%20Main%20(no%20tasks).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Interface%20Main%20(one%20task).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Set%20Task%20Status%20(done).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20Set%20Task%20Status%20(requested).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20(assigned).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20(done).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20(no%20bids).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20(one%20bid).png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20Location.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Requester%20View%20Task%20Photo.png" width="250"> 
+<img src="https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Sign%20Up.png" width="250"> 
 
 [Edit User Profile](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Mockup%20PNGs/Edit%20User%20Profile.png)
 
