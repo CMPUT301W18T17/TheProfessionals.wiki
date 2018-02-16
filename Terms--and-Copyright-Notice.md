@@ -35,15 +35,23 @@ A user is any user who is logged into our system. They can be in either of the t
 * <a name="r1">**Requester**</a> -  A state in which the user can create and manage their tasks, monitor who has bid on their tasks, and eventually select the person who will fufill the task (the Provider)  
 *  <a name="p1">**Provider**</a> -  A state in which the user can bid on created tasks, and manage any ongoing bids. 
   
-A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. 
+A user must be in either the Provider or Requester view. Views are clearly distinguished by colour theme, and a user can easily switch view with a UI toggle. Below are the key interactions and UI components (note* not complete) of the Task Provider and Requester. 
 
 
 * **Provider View**: The UI options and actions available to a user in the Task Provider state  
     * UI VIEWS
        * **Provider Task View**: The detailed UI and fields that show to the Task provider  
-       * **Place Bid:** The action item (button click) to place a bid on a task. Only available in the Provider View.
+       * **Provider Assigned Task List View**: A list of tasks view that have been assigned to a task provider
+       * **Provider Search List View**: A list of tasks view determined by a search
+       * **Provider Map View"**: A map view where the provider can see requested tasks within 5km of his/her location
+       * **Provider Profile View**: A view that shows the Requester information for the provider
+        * **User Profile View:** The view which displays the user contact info
     * ACTIONS
        * **Place Bid:** The action item (button click) to place a bid on a task from the "Provider TaskList view". Only available in the Provider View.
+       * **View User:** Action item to view profile of Task Requester
+       * **Edit Profile:** Action item to edit user profile
+
+
 
 
 
@@ -57,7 +65,9 @@ A user must be in either the Provider or Requester view. Views are clearly disti
             * _Requester Task Done view_ - detailed UI and fields when task is in 'Done State'
         * **Requester BidList View** -  The list view of bids a task requester has with status "Bidded"
         * **Requester AssignedList View** -  The list view of tasks a task requester has with status "Assigned"
-        * **Requested TaskList View** -  The list view of tasks a task requester has with Status "Assigned" or "Bidded". 
+        * **Requester TaskList View** -  The list view of tasks a task requester has with Status "Assigned" or "Bidded"
+        * **Requester Profile View**: A view that shows the Profile information of the Provider, including the rating. 
+        * **User Profile View:** The view which displays the user contact info
     * ACTIONS
         * **Add Task** The action item (button click) in lower menu to create a task. Only available in the Requester View.
         * **View Requested Tasks** The action item (button click) in lower menu to view tasklist. Only available in the Requester View.  
@@ -67,7 +77,10 @@ A user must be in either the Provider or Requester view. Views are clearly disti
         * **Accept Bid** The action item (button click) on each bid in "Requester Task View". Only available in the Requester View.
         * **Set Done** The action item (button click) on task "Requester Task View" when Task Status is Assigned. Only available in the Requester View.
         * **Set Requested** The action item (button click) on task "Requester Task View" when Task Status is Assigned. Only available in the Requester View.
-        ** **Select Task Map** - Action item (button click) on "Requester Task View" which allows the user to set/edit a geo-location for the task. 
+        * **Select Task Map** - Action item (button click) on "Requester Task View" which allows the user to set/edit a geo-location for the task. 
+        * **Review Provider** - Action item (button click) on "Requester Task View" when task is Set to "Done". This allows the user to review the provider
+       * **View User:** Action item to view profile of Task Provider
+       * **Edit Profile:** Action item to edit user profile
 
 #### Map  
 This allows a task to be represented with a marker on the map. It has three different types of access:  
