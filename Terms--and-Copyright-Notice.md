@@ -1,6 +1,6 @@
 Our app is used to connect those who require help with those who can provide the help. While creating our UI and interactions we studied popular apps such as Uber, Freelancer, and Facebook for understanding how to handle screen constraints and user interactions. 
 
-Key terms are listed below:   
+Key terms and generalized rules are listed below:   
 
 #### Task 
 This is the job required by the [requester](#r1) and fulfilled by the [provider](#p1). There is one task, but not all of its attributes will be shown between the Requester and Provider. A task will hold the following items:
