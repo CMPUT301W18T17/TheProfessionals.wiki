@@ -7,7 +7,7 @@ Welcome to the TheProfessionals wiki!
 * Hailan X - HailanXyouknow
 * Lauren H.-L. - guessworks
 * Zhipeng Z - zhipeng4
-* kaixiang #####
+* Kaixiang kai -KaixiangCS
 
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases)
