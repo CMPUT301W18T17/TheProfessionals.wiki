@@ -266,7 +266,7 @@
 |Trigger | User clicks an “Accept” button on the US 05.05.01 bid list |
 | Precondition | |
 | Postcondition| If succeed, the user can accept a bid, the system will automatically send the task provider a notification, delete other bids and set the task’s status to assigned. |
-|Basic Flow| The user clicks “Accept” option, the bid gets accepted.|
+|Basic Flow| 1. The user clicks “Accept” option <br/>2. System accepts bid. <br/>3. System send sends notification to task Provider <br/>4. System clears any remaining bids on taks |
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| |
 
