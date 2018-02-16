@@ -300,21 +300,6 @@
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="6.02.01">**6.02.01**</a>  |
-| Name | Task Requester |
-| Participating Actors|Task Requester|
-|Goal |For the task status to be set to “Requested” and reopen it for bidding. |
-|Trigger | User selects “Task” in view from [6.01.02](#6.01.02) (View my assigned tasks)|
-| Precondition |User has account. (User does not have to have assigned tasks)|
-| Postcondition|The task selected will now be set with status “Requested” and open for bidding.    |
-|Basic Flow|  1.  User will select task from list of tasks in US [06.01.01](#6.01.01) <br/>2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status” <br/>3.  User will initiate action item next to Status. <br/>4.  System presents drop down with options of “Done”, “Requested” <br/>4.  User selects “Requested” <br/>5.  System will change status of Task and present details in view mode.  |
-|Alternative Flow||
-|Exception Flow| |
-
-
-
-| TYPE | DESCRIPTION|
-| ------------------  |---------------------------------------------------------|
-| ID |   <a name="6.03.01">**6.03.01**</a>  |
 | Name | View my Task Details|
 | Participating Actors|Task Provider|
 |Goal |For the task provider to see the details of a task assigned to him/her |
@@ -334,9 +319,9 @@
 | Participating Actors|Task Requester|
 |Goal |For the task status to be set to “Done” |
 |Trigger | User selects “Task” in view from [6.01.01](#6.01.01) (View my assigned tasks) |
-| Precondition |User has account. (User does not have to have assigned tasks)|
+| Precondition |User has account. (User does not have to have assigned tasks); Selected task has status 'assigned.'|
 | Postcondition|The task selected will now be set with status “Done”    |
-|Basic Flow| 1.  User will select task from list of tasks in US [6.01.01](#6.01.01)  <br/> 2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status”  <br/> 3.  User will initiate action item next to Status  <br/> 4.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Done”  <br/> 5.  System will change status of Task and present details in view mode. |
+|Basic Flow| 1.  After user select a task from list of tasks in US [6.01.01](#6.01.01), system will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/> 2.  User will initiate action item next to Status  <br/> 3.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Done”  <br/> 5.  System will change status of Task and present details in view mode. |
 |Alternative Flow|  |
 |Exception Flow|  |
 
@@ -349,7 +334,7 @@
 |Trigger | User selects “Task” in view from [6.01.01](#6.01.01) (View my assigned tasks) |
 | Precondition |User has account. (User does not have to have assigned tasks)|
 | Postcondition|The task selected will now be set with status “Done”    |
-|Basic Flow| 1.  User will select task from list of tasks in US [6.01.01](#6.01.01)   <br/> 2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status”  <br/> 3.  User will initiate action item next to Status  <br/> 4.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Done”  <br/> 5.  System will change status of Task and present details in view mode. |
+|Basic Flow| 1.  After user select a task from list of tasks in US [6.01.01](#6.01.01), system will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/> 2.  User will initiate action item next to Status  <br/> 3.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Requested”  <br/> 5.  System will change status of Task and present details in view mode. |
 |Alternative Flow|  |
 |Exception Flow|  |
 
@@ -358,12 +343,12 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="8.01.01">**8.01.01**</a>  |
 | Name | Add task offline  |
-| Participating Actors| |Task Requester|
-|Goal |For a task to be added while offline and synced once online |
-|Trigger | User follows prompt of “Edit Task” in US 01.03.011 |
+| Participating Actors| Task Requester|
+|Goal |Add task offline and synced once online |
+|Trigger | User selects add task option (US 01.03.01) |
 | Precondition |User has account and is currently offline |
-| Postcondition|While offline - A task will be created/stored locally When online - task will be synced with db and updated.|
-|Basic Flow|   1. System presents user with flow from [US 01.01.01](#1.01.01)  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
+| Postcondition|While offline - A task will be created/stored locally When online - task will be updated and synced to online server.|
+|Basic Flow|   1. System presents user with flow from [US 01.01.01](#1.01.01)  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 6. System creates dialog for customer, letting them know they are syncing the data.  <br/>7. System presents “Success” message when all information is synced.  <br/> 8. System updates status of unpublished tasks to “Requested” |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data   <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
 
@@ -375,7 +360,7 @@
 |Goal | For a task to be edited while offline and synced once online |
 |Trigger | User follows prompt of “Edit Task” in US 01.03.01 |
 | Precondition | User has account with tasks created and is currently offline |
-| Postcondition|While offline - The edited task will be updated/stored locally When online - task will be synced with db and updated.|
+| Postcondition|While offline - The edited task will be updated/stored locally When online - task will be updated and synced to online server.|
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
@@ -391,18 +376,18 @@
 | Postcondition|System saves pictures as part of additional details|
 |Basic Flow|1. User selects add photograph(s) option.<br/>2. System brings up user’s saved photographs.<br/>3. User selects photographs they want to display.<br/>4. System saves photographs as part of task.|
 |Alternative Flow||
-|Exception Flow|Access to photos not granted<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
+|Exception Flow|*Photo size exception* <br/> 3. See 9.03.01. <br/> *Access to photos not granted*<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="9.02.01">**9.02.01**</a>  |
 | Name | View Attached Photographs|
-| Participating Actors|Task Requester or Task Provider|
+| Participating Actors|User|
 |Goal |Allow the task requester or the task provider to view any attached photograph for a task.|
 |Trigger | The task requester or the task provider click on the photograph attached to the task. |
-| Precondition | The task requester has attached photographs to the task.|
-| Postcondition| |
-|Basic Flow|  1.User click the on the photograph on the detailed Task UI <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. <br/> 3.User can click the return button which located at the top left corner to return to the previous page (provider view Task/requester view Task). |
+| Precondition | The general user have access to attached photographs to the task.|
+| Postcondition| Photographs are shown to user|
+|Basic Flow|  1.User click on the photograph on the detailed Task UI <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. |
 |Alternative Flow| |
 |Exception Flow|If there is no photograph for this task there will be no reaction by clicking the blank photo field since it was optional when task Requester create a task.|
 
@@ -410,14 +395,14 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="9.03.01">**9.03.01**</a>  |
 | Name |Photo size|
-| Participating Actors|Sys admin|
+| Participating Actors|Users and Sys admin|
 |Goal |All uploaded photographs under 65536 bytes in size|
 |Trigger |A Task requester adds photograph(s) (see US 09.01.01)|
 | Precondition |A task requester attempts to add photographs to a task|
-| Postcondition|Only photographs of specified size or under may be added|
-|Basic Flow|1. System receives photograph(s)<br/>2. If a photo is over the specified limit, do either:<br/>&nbsp;&nbsp;2.1 Save only the photos under specified size<br/>&nbsp;&nbsp;2.2 Return user to select photo page|
+| Postcondition|Photographs of specified size or under may be added|
+|Basic Flow|1. System receives photograph(s)<br/>2. Photo is saved <br/> 3.User returns to previous page|
 |Alternative Flow||
-|Exception Flow||
+|Exception Flow|2. Photo is over limit. 3. User returns to previous page with the option to select another photograph.|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -428,9 +413,9 @@
 |Trigger |1. On creation (see US 01.01.01 task creation--- Basic flow 2)<br/> 2.On edit (see US 02.01.01 --- Basic flow 3.4)|
 | Precondition |User is trying to create a new task or to edit a exist task.|
 | Postcondition|System saves the location as part of additional details.|
-|Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.Finally after system recognize and save the information of location, it will show the detail of the location on the mini-map.|
-|Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
-|Exception Flow|Here if the user enter an invalid location in the blank, then the interface will pop a message “Address not found ” as a reminder.|
+|Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.System recognize and save the information of location, it will show the detail of the location on the mini-map.|
+|Alternative Flow|1. User clicks on the mini-map directly to show the information about his/her location.<br/>2.The system recognizes and save the information as the part of the task’s details after user click the add/edit button.|
+|Exception Flow|1. User enters an invalid location. 2. Interface pops a message “Address not found."|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -441,33 +426,32 @@
 |Trigger |Click on the map when viewing a task.|
 | Precondition |The user is currently viewing a task.|
 | Postcondition||
-|Basic Flow|1. User click the on the map on the view page.<br/>2. The user interface change from provider view Task/requester view Task to provider view Task Location/requester view Task Location which only display the task title, the map which shows the location graphically and a textual location address.<br/>3.User can click the return button which located at the top left corner to return to the provider view Task/requester view Task.|
+|Basic Flow|1. User clicks the on the map on the view page.<br/>2. System shows the enlarged map which has the location graphically and a textual location address.|
 |Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
-|Exception Flow|If there is no information of the location for this task then there will be no informations will be shown in this interface(provider view Task Location/requester view Task Location) except the title of the task since it was optional when task Requester create a task.|
-
+|Exception Flow|If there is no information of the location for this task then there will be no informations will be shown in this interface except the title of the task.|
 
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="10.03.01">**10.03.01**</a>  |
-| Name |Showing all the task nearby|
-| Participating Actors|The task provider|
-|Goal |To show all the task nearby the task provider within 5 km|
+| Name |Showing tasks nearby|
+| Participating Actors|Task provider|
+|Goal |Show all tasks nearby the task provider within 5 km|
 |Trigger |Click the location icon which located at the bottom line|
 | Precondition ||
-| Postcondition|Save the change if the task provider place bid to a requested task or place bid to a bided task|
-|Basic Flow|1. After the task provider entered this interface, the map will show all the task within 5km by the center of user’s current location.<br/>2. User can select a task by click on it in the map and it will change the interface to the information of the task.<br/>3.Now user can place bid to an requested task or add bid to an bidded task.<br/>4.Finally user click place bid to save the change.<br/>5.Click on the top-right button to back to the Provider Task Map.<br/>6.The user can select a another task to do again from step 2 or click the top-right button to back to the previous page.|
+| Postcondition|All tasks within 5km are shown.|
+|Basic Flow|1.  System shows all tasks within 5km on map with user’s current location as the centre.<br/>2. User can select a task by click on it in the map and it will change the interface to the information of the task.|
 |Alternative Flow||
-|Exception Flow|Since we can click the location icon which located at the bottom line, if we try to change some information in the previous page and we didn’t save it, this may cause some problems of losing data.|
+|Exception Flow||
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="11.01.01">**11.01.01**</a>  |
 | Name | Block Task Provider |
 | Participating Actors|Task Requester|
-|Goal |For a Task Provider to be blacklisted by action of the Task Requester and be unable to bid on any projects related to that Task Requester.  |
+|Goal |Block task provider (disallow them to bid on tasks posted by current user.)|
 |Trigger | User selects “Block” on UI showing Task Requestors Info. |
-| Precondition |User has account|
+| Precondition |User has account; |
 | Postcondition|The Blocked Task Provider is listed as “Blocked” for that Task Requester    |
 |Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. |
 |Alternative Flow||
@@ -494,12 +478,12 @@
 | ID |   <a name="11.03.01">**11.03.01**</a>  |
 | Name | Edit a Review |
 | Participating Actors|Task Requester|
-|Goal |For the task requester to edit their initial review of a Task Provider |
+|Goal |Task requester have the edit review of a Task Provider updated in the system |
 |Trigger | User selects UI action item next to Task Provider user name on Details Task View of one of their Tasks that is in “Done” status.  |
 | Precondition |User has account, and user has a task in “Done” status with an existing review. |
 | Postcondition| User review is updated.    |
-|Basic Flow|  1.  System presents user with UI screen showing “Task Provider” user name, the Rating the user previously gave, and comment (if exists). There is also an action item the user can select to edit. <br/> 2. User clicks action item to edit. <br/> 3. User can input into the Comment field and adjust rating<br/> 4. User inputs text and edits rating. <br/> 5. User selects “Save” <br/>  6. System refreshes Review UI with new text edits and rating edits. |
-|Alternative Flow||
+|Basic Flow|  1. User enters new review into the comment field and adjust rating <br/> 2. User selects “Save” <br/>  3. System refreshes Review UI with new text edits and rating edits. |
+|Alternative Flow|2. User selects the cancel option and is returned to previous page.|
 |Exception Flow| |
 
 
@@ -511,8 +495,8 @@
 |Goal |For the Task Provider to be notified of a new “Review” |
 |Trigger |A Task Requester updates/saves a review against the “Task Provider”|
 | Precondition |Task Provider was assigned to a Task, and that Task had been set to “Done” |
-| Postcondition|Task Requester is notified of Review.  |
-|Basic Flow| 1. System presents user with message indicating they have been reviewed. On the notice is a link to see the review.  <br/>2. User selects Link  <br/>3. System redirects user to their “Contact Information UI”. Displayed is their photo (if any), name, and contact info. As well there is an average rating, and at the top of their rating and comment section is a new rating and comment. |
+| Postcondition|Task Requester is notified of the review.  |
+|Basic Flow| 1. System presents user with message indicating they have been reviewed. <br/>2. User selects message. <br/>3. System redirects user to the review.|
 |Alternative Flow|  *Ignore Notification* <br/>2.1 User swipes notification aside. |
 |Exception Flow| |
 
@@ -522,9 +506,9 @@
 | Name | Add Review |
 | Participating Actors| Task Requester |
 |Goal | User can give a rating and review to the task provider|
-|Trigger | After the task is done, the user can click a button called “Rate The Provider” |
+|Trigger | User can select the “Rate The Provider” option.|
 | Precondition | The task is done |
-| Postcondition|1. If success, the review and rating will be posted <br/> 2. The average rating will be displayed as a number beside the user's name with the total number of reviews(For task provider is the average star that received and for task requester will be the average star that they give)<br/>|
-|Basic Flow| 1. The user clicks the “Rate The Provider” button  <br/> 2. The system presents the user with UI to rate (view stars) and add a comment review (maximum: 300 char) <br/> 3. The user enters input and rating <br/> 4. The user click save  <br/> 5. The system refreshes the UI with the rating saved <br/>|
-|Alternative Flow| 4.1 The user saves with out a rating <br/> 4.2 The system notifies the user that that  rating must be selected to save  |
+| Postcondition| Review and rating will be posted with the average rating and the total number of review as numbers beside the user's name.|
+|Basic Flow| 1. The user selects the “Rate The Provider” option.  <br/> 2. The system presents the user with UI to rate and add a comment review (maximum: 300 char) <br/> 3. The user enters review and rating <br/> 4. The user clicks save.  <br/> 5. The system refreshes the UI with the new rating saved <br/>|
+|Alternative Flow| *User Cancels* <br/> 2. User selects the 'back' option and is redirected to the previous page. <br/> *No rating* <br/> 4.1 The user saves without a rating <br/> 4.2 The system notifies the user to have a rating. |
 |Exception Flow| |
