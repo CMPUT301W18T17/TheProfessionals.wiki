@@ -1,1 +1,1 @@
-[Project Timeline Feb.15, 2018](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/asserts/Project_Timeline_Feb15.pdf)
+[Project Timeline Feb.15, 2018](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/Project%20Timelines/Project_Timeline_Feb15.pdf)
