@@ -6,7 +6,7 @@ Welcome to the TheProfessionals wiki!
 * Logan Y - LoganYue
 * Hailan X - HailanXyouknow
 * Lauren H.-L. - guessworks
-* Zhipeng Z - #####
+* Zhipeng Z - zhipeng4
 * kaixiang #####
 
 Project Part 2 Deliverables
