@@ -47,7 +47,7 @@
 |Basic Flow|1. System provides space for task requester to enter <br/>“Title”, “Description”, “Location”, “Date”  and UI to add a photo. <br/>2. Task requester enters Title, Description, Location, and Date.<br/>3. Task requester selects “Add Task” button.<br/>4. System notifies task requester that Task is successfully created <br/>and task requester is redirected back to Task List view|
 |Alternative Flow|2.1 Task requester clicks “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
 |Exception Flow|*Essential field exception:*<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.02.01">**1.02.01**</a>  |
@@ -60,7 +60,7 @@
 |Basic Flow|1. Task requester requests list of tasks.<br/>2. System displays list of tasks created by requester.|
 |Alternative Flow|*Edit Task*<br/>2.1 Task requester selects a previously <br/>made task and is sent to an edit page (see US 01.03.01)<br/>2.1 Create Task<br/>task requester selects create task and is sent to a task creation page(see US 01.01.01)|
 |Exception Flow|*No created tasks*<br/>2.1 Task requester does not have any posted task requests<br/>2.2 System displays a message stating that the user does not have any created tasks|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.03.01">**1.03.01**</a>  |
@@ -73,7 +73,7 @@
 |Basic Flow|1. Task Requester selects a task they have created.<br/>2. System sends Task requester to a task editor page.<br/>3. Task requester Edits any of: <br/>&nbsp;&nbsp;3.1 Title<br/>&nbsp;&nbsp;3.2 Description<br/>&nbsp;&nbsp;3.3 Picture<br/>&nbsp;&nbsp;3.4 Location<br/>&nbsp;&nbsp;3.5 Date<br/>4. Task requester selects save changes option.<br/>5. System saves and updates changes and Task requester is returned to the task view page.|
 |Alternative Flow|*Task deletion (01.04.01)*<br/>3.1 Task requester selects delete option.<br/>3.2 System deletes the task and returns the Task requester to task view page.<br/>3.3 System returns the user to the updated task view page.|
 |Exception Flow|Task not editable<br/>1.1 The system notifies the user that they are unable to edit the task.|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.04.01">**1.04.01**</a>  |
@@ -86,7 +86,7 @@
 |Basic Flow|1. System sends a message to all users who have bid on the task.<br/>2. System deletes task.<br/>Task requester is returned to the task view page(01.01.01).|
 |Alternative Flow||
 |Exception Flow||
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.01.01">**2.01.01**</a>  |
@@ -99,7 +99,7 @@
 |Basic Flow|A. Task Creation<br/>Upon creating a task, it’s status is automatically set to requested<br/>B. Task Bid<br/>On first task bid, task status is set to bidded by system <br/>c. Task assigned<br/>When a task requester accepts a bid on a task, the system sets the task status to assigned<br/>D. Task Done<br/>When an assigned task is completed, the task requester can set the task status to done|
 |Alternative Flow|E. Task not completed<br/>If an assigned task is not completed, the task requester may set the status to requested (see US 07.02.01)|
 |Exception Flow||
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.02.01">**2.02.01**</a>  |
@@ -112,7 +112,7 @@
 |Basic Flow|1. User selects a displayed task.<br>2. System moves user to a task info page that displays:<br/>&nbsp;&nbsp;2.1 Title<br/>&nbsp;&nbsp;2.2 Description<br/>&nbsp;&nbsp;2.3 Status<br/>&nbsp;&nbsp;2.4 Lowest Bit (if any)|
 |Alternative Flow||
 |Exception Flow|*Deleted task*<br/>2.1 Task has been deleted in which case the user will be notified and returned to their previous page|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="3.01.01">**3.01.01**</a>  |
@@ -125,7 +125,7 @@
 |Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
 |Alternative Flow|*User Does Not Select a Photo*<br/>2. User fills in real name, user name, email and phone. However, no photo is selected.  <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a default photo.  <br/><br/> *User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email and phone. <br/> 2. User press “Cancel” button <br/> 3. System brings user back to main login page|
 |Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="3.02.01">**3.02.01**</a>  |
@@ -138,7 +138,7 @@
 |Basic Flow|  1. System provides space for contact info (email and phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User clicks “SAVE” button <br/>4. System notifies user about the updated user information and directs user back to main page  |
 |Alternative Flow| *User edits profile picture* <br/>2. User types in new contact information in corresponding fields and/or clicks on profile picture<br/> &nbsp;&nbsp; 2.1. System allows user to select a photo and brings user back to the editing page with the new photo in place. <br/> &nbsp;&nbsp; 2.2. Goes back to step 3 in basic flow. <br/><br/>*User Cancels* <br/> 1. System provides space for contact info (email and phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
 |Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/> &nbsp;&nbsp; 3.1. System highlights any field that is empty or in the wrong format <br/> &nbsp;&nbsp; 3.2. User edits info and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.||
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="3.03.01">**3.03.01**</a>  |
@@ -151,7 +151,7 @@
 |Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects back button. <br/> 3. System brings user back to original view |
 |Alternative Flow| |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="4.01.01&4.02.01">**4.01.01 & 4.0201**</a>  |
@@ -163,7 +163,7 @@
 | Postcondition|All tasks (with status 'requested' or 'bidded' ) that contain the keywords situated in the search box will be shown to the user in a list.|
 |Basic Flow|1. System lists all tasks that have all the keywords specified by the user. Each task has the requester’s username, title, status, lowest bid so far (if any). <br/> 2. User can scroll through the list to see the result and find the needed task   |
 |Alternative Flow|*No Search Result*  <br/> 1. There is no result with all of the keywords <br/> &nbsp;&nbsp;  1.1. System indicates there is no result|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.01.01">**05.01.01**</a>  |
@@ -176,7 +176,7 @@
 |Basic Flow| 1. After view the task detail <br/>2. The user clicks on the “Place Bid” button. <br/> 3. A new window will show up and prompts the user to enter a monetary amount. <br/> 4. If the user click “place bid” button: <br/> &nbsp;&nbsp; 4.1. If the user input value is valid, then post it(add it to the list in US 05.02.01) <br/> 5. If the user clicks "go back" button, then abandon the current situation and go back <br/>|
 |Alternative Flow| 1. If the user does not want to enter anything, the user can go back to the view task detail window |
 |Exception Flow| 1. If the user input value is not convertible to a number, abandon it and prompts the user to enter a new value <br/> 2. If the user input value is equal or higher than the current bid value, abandon it and prompts the user to enter a new value<br/>|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.02.01">**05.02.01**</a>  |
@@ -189,7 +189,7 @@
 |Basic Flow| 1. User clicks a view my tasks button <br/>2. System pick and display the user’s valid bidded tasks(whatever the bid is got refused by the requester or not and task with “requested” status will show up in the list first then those “bidded” ones), each with its title, requester username, status, lowest bid so far, and the user’s bid. <br/> &nbsp;&nbsp; 2.1. If the user clicks one of the tasks in the list, a detailed description with the task’s title, description, location on the map, status, task requester username, task requester profile, lowest bid so far, and the user’s bid will show up. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.1 If the bid did not get refused by the requester, there will be a “cancel” button, so the provider can cancel the bidding and the requester will be informed(Before the requester accepts it). <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.2. If the user’s bid is not the lowest anymore, the user will be notified(the lowest bid will be displayed in red, send a notification etc.) and the user is allowed to change the monetary amount. <br/> |
 |Alternative Flow| 1. User can choose how to sort those tasks(By name, date, price…) |
 |Exception Flow| 1. If the user does not have any bidded task(on failure), a “You currently do not have any valid tasks.” message will be displayed in a new window. <br/> 2. If the user input value is not convertible to a number, abandon it and prompts the user to enter a new value<br/>|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.03.01">**05.03.01**</a>  |
@@ -202,7 +202,7 @@
 |Basic Flow| 1. The user will be notified after a task provider makes bidding <br/>2. There will be three options for the user: <br/> &nbsp;&nbsp; 2.1. The user can click a “OK” option to close the notification dialog box and make decision later <br/> &nbsp;&nbsp; 2.2. The user can click a “Confirm” option to accept the bid directly (this will lead to the task’s status change to “assigned”).<br/> &nbsp;&nbsp; 2.3. The user can click a “Decline” option to decline the bid directly(if there is no other bidding, the task’s status will be change to “requested”)<br/>|
 |Alternative Flow| |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.04.01">**05.04.01**</a>  |
@@ -215,7 +215,7 @@
 |Basic Flow| 1. User clicks “View my bidded tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| If the user does not have any bidded tasks, the user will see a window with “You currently do not have any bidded tasks”. |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.05.01">**05.05.01**</a>  |
@@ -228,7 +228,7 @@
 |Basic Flow| 1. User click a valid task <br/>2. User see task title, task description, task location on map, profile picture, task status and a list of bids on that task with the bidder’s username and monetary account.<br/>|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.06.01">**05.06.01**</a>  |
@@ -241,7 +241,7 @@
 |Basic Flow| The user clicks “Accept” option, the bid gets accepted.|
 |Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="05.07.01">**05.07.01**</a>  |
@@ -254,7 +254,7 @@
 |Basic Flow| The user click “Decline” option, the bid get declined. |
 |Alternative Flow| The user clicks cancel, the user will go back to the bids list |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**6.01.01**</a>  |
@@ -268,7 +268,7 @@
 |Alternative Flow| *View Task*  <br/>3.1 or 5.1 User Selects an item  <br/>3.2 or 5.2 System proceeds to US [06.03.01](#6.03.01) <br/> 3.2 or 5.2 System proceeds  to US [09.02.01](#9.2.01)  |
 |Exception Flow| |
 
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="6.02.01">**6.02.01**</a>  |
@@ -282,7 +282,7 @@
 |Alternative Flow||
 |Exception Flow| |
 
-
+<br/><br/>
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -296,7 +296,7 @@
 |Basic Flow|  1. System will present detailed view of task, with  “Title”, “Description”, Requester user name, “Status”, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/>  2. User swipes left to close Task details <br/>  3. System presents list where user had originally clicked the item. |
 |Alternative Flow|*View Requester*  <br/> 2.1a. User clicks Requester user name  <br/>2.2a System proceeds to US [03.03.01](#3.03.01) <br/><br/>*View Geo-location*  <br/>2.1b. User selects geo-location action item  <br/> 2.2b. System proceeds to  US [10.02.01](#10.02.01)<br/><br/>*View Photo*  <br/>2.1c. User clicks on image  <br/>2.2c.  System proceeds  to US [09.02.01](#9.02.01)  |
 |Exception Flow|  |
-
+<br/><br/>
 
 
 | TYPE | DESCRIPTION|
@@ -311,7 +311,7 @@
 |Basic Flow| 1.  User will select task from list of tasks in US [6.01.01](#6.01.01)  <br/> 2.  System will present detailed view of task, with  “Title”, “Description”, Requester user name, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). There is an action item listed next to to “Status”  <br/> 3.  User will initiate action item next to Status  <br/> 4.  System presents drop down with options of “Done”, “Requested”  <br/> 4.  User selects “Done”  <br/> 5.  System will change status of Task and present details in view mode. |
 |Alternative Flow|  |
 |Exception Flow|  |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="7.02.01">**7.02.01**</a>  |
@@ -325,7 +325,7 @@
 |Alternative Flow|  |
 |Exception Flow|  |
 
-
+<br/><br/>
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -339,7 +339,7 @@
 |Basic Flow|   1. System presents user with flow from [US 01.01.01](#1.01.01)  <br/> 2. User save Task  <br/>3. System present user with message that user is currently offline, but once online the task will be published.    <br/> 4. System presents user with list view US 01.02.01. Newly added task has status of “...”  <br/> 5. User eventually connects  <br/> 5. System creates dialog for customer, letting them know they are syncing the data.  <br/>6. System presents “Success” message when all information is synced.  <br/> 7. System updates status of unpublished tasks status to “Requested” |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data   <br/> 7.1. System present user with message saying an error occurred along with the title of the Task(s) that were unable to be added. |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="8.02.01">**8.02.01**</a>  |
@@ -352,7 +352,7 @@
 |Basic Flow| 1.  System presents user with flow from US 01.03.01 but with exception<br/> 2.  User has saved changes to Task <br/> 3.  System present user with message that user is currently offline, but once online the task changed will be published <br/>4.  System presents user with list view US 01.02.01. Any changes are reflected in the list view.  <br/> 5.  User eventually connects <br/> 6.  System creates dialog for customer, letting them know they are syncing the data. <br/>7.  System presents “Success” message when all information is synced. |
 |Alternative Flow||
 |Exception Flow| System was unable to sync data  <br/> 7.1.  System present user with message saying an error occurred along with the title of the Task(s) that were unable to be edited.  |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="9.01.01">**9.01.01**</a>  |
@@ -365,7 +365,7 @@
 |Basic Flow|1. User selects add photograph(s) option.<br/>2. System brings up user’s saved photographs.<br/>3. User selects photographs they want to display.<br/>4. System saves photographs as part of task.|
 |Alternative Flow||
 |Exception Flow|Access to photos not granted<br/>2.1 System prompts user to allow access to photographs<br/>&nbsp;&nbsp;2.1.1If user chooses not to allow, system returns user to the task creation/edit page|
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="9.03.01">**9.03.01**</a>  |
@@ -378,7 +378,7 @@
 |Basic Flow|1. System receives photograph(s)<br/>2. If a photo is over the specified limit, do either:<br/>&nbsp;&nbsp;2.1 Save only the photos under specified size<br/>&nbsp;&nbsp;2.2 Return user to select photo page|
 |Alternative Flow||
 |Exception Flow||
-
+<br/><br/>
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -392,7 +392,7 @@
 |Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. |
 |Alternative Flow||
 |Exception Flow| |
-
+<br/><br/>
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -407,7 +407,7 @@
 |Alternative Flow||
 |Exception Flow| |
 
-
+<br/><br/>
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
@@ -422,7 +422,7 @@
 |Alternative Flow||
 |Exception Flow| |
 
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="11.04.01">**11.04.01**</a>  |
@@ -435,7 +435,7 @@
 |Basic Flow| 1. System presents user with message indicating they have been reviewed. On the notice is a link to see the review.  <br/>2. User selects Link  <br/>3. System redirects user to their “Contact Information UI”. Displayed is their photo (if any), name, and contact info. As well there is an average rating, and at the top of their rating and comment section is a new rating and comment. |
 |Alternative Flow|  *Ignore Notification* <br/>2.1 User swipes notification aside. |
 |Exception Flow| |
-
+<br/><br/>
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="11.05.01">**11.05.01**</a>  |
