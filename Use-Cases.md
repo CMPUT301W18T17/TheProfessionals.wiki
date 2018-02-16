@@ -19,7 +19,7 @@
 * [Use Case 05.07.01](#05.07.01)Decline Bid (Task Requester)
 * [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
 * [Use Case 06.02.01](#6.02.01) View my assigned Task List (requester)  
-* [Use Case 06.03.01](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/US%2006.03.01.md) View Task Details  
+* [Use Case 06.03.01](#6.03.01) View Task Details  
 * [Use Case 07.01.01](#7.01.01) Change my task status (Done)  
 * [Use Case 07.02.01](#7.02.01)   Change my task status (Requested)  
 * [Use Case 08.01.01](#8.01.01)  Add task offline  
