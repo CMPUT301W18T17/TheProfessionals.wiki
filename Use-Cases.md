@@ -292,8 +292,7 @@
 |Trigger | User selects “View my assigned tasks” |
 | Precondition |User has account. (User does not have to have assigned tasks) |
 | Postcondition|User will either see a list of his/her tasks in status “Assigned” or, will see an empty screen informing the user they have no assigned tasks currently|
-|Basic Flow|  1. System will present a scrollable list of tasks. Each item will show the amount of  the accepted bid, the status (either “Assigned” or “Completed”), the name of the requester, and the title of the task. There is also an option to view only those in “Assigned” or “Completed” <br/> 2. User selects “Assigned”
-System filters list to only present tasks in status “Assigned”. The system presents a UI similar to 1, except “Assigned” is clearly selected. <br/>3.User selects “Completed” <br/>4.System filters list to only present tasks in status “Completed”. The system presents a UI similar to 1, except “Completed” is clearly selected. |
+|Basic Flow| 1. System will present a scrollable list of tasks. Each item will show the amount of the accepted bid, the status (either “Assigned” or “Completed”), the name of the requester, and the title of the task. There is also an option to view only those in “Assigned” or “Completed” <br/> 2. User selects “Assigned” <br/> 3. System filters list to only present tasks in status “Assigned”. The system presents a UI similar to 1, except “Assigned” is clearly selected. <br/>4. User selects “Completed” <br/>5. System filters list to only present tasks in status “Completed”. The system presents a UI similar to 1, except “Completed” is clearly selected. |
 |Alternative Flow| *View Task*  <br/>3.1 or 5.1 User Selects an item  <br/>3.2 or 5.2 System proceeds to US [06.03.01](#6.03.01)  |
 |Exception Flow| *No tasks Assigned* <br/>1.1 System will present blank screen with message telling the user they have no assigned tasks, and presents a button/action to view all unassigned tasks. <br/>1.2 User follows action item. <br/> 1.3 System takes user to US 04.02.01 |
 
@@ -307,8 +306,8 @@ System filters list to only present tasks in status “Assigned”. The system p
 |Trigger | User selects “View my tasks” |
 | Precondition |User has account. (User does not have to have assigned tasks)|
 | Postcondition|User will either see a list of his/her tasks in status “Assigned” or, will see an empty screen informing the user they have no tasks currently|
-|Basic Flow|  1. System will present a scrollable list of tasks. Each item will show the amount of  my bid, the status (either “Assigned” or “Completed”), the name of the requester, and the title of the task. There is also an option to view only those in “Assigned” or “Completed” <br/> 2.User selects “Assigned” <br/> 3.System filters list to only present tasks in status “Assigned”. The system presents a UI similar to 1, except “Assigned” is clearly selected. <br/> 4.User selects “Completed” <br/> 5.System filters list to only present tasks in status “Completed”. The system presents a UI similar to 1, except “Completed” is clearly selected. |
-|Alternative Flow|*View Task* <br/> [3|5].1 User Selects an item <br/>[3|5].2 System proceeds to US 06.03.01|
+|Basic Flow|  1. System will present a scrollable list of tasks. Each item will show the amount of  my bid, the status (either “Assigned” or “Completed”), the name of the requester, and the title of the task. There is also an option to view only those in “Assigned” or “Completed” <br/> 2. User selects “Assigned” <br/> 3. System filters list to only present tasks in status “Assigned”. The system presents a UI similar to 1, except “Assigned” is clearly selected. <br/> 4. User selects “Completed” <br/> 5. System filters list to only present tasks in status “Completed”. The system presents a UI similar to 1, except “Completed” is clearly selected. |
+|Alternative Flow| *View Task* <br/> 3.1 or 5.1 User Selects an item <br/>3.2 or 5.2 System proceeds to US 06.03.01|
 |Exception Flow| *No tasks Assigned.* <br/> 1.1 System will present blank screen with message telling the user they have no assigned tasks, and presents a button/action to view all unassigned tasks. <br/> 1.2 User follows action item. <br/>1.3 System takes user to US 04.02.01 |
 
 | TYPE | DESCRIPTION|
@@ -333,8 +332,7 @@ System filters list to only present tasks in status “Assigned”. The system p
 |Trigger | User selects “Task” in view from [6.01.01](#6.01.01) (View my assigned tasks) |
 | Precondition |User has account and selected task has status 'assigned.'|
 | Postcondition|The task selected will now be set with status “Done”    |
-|Basic Flow| 1. System will present an action to edit Status with each task listed in US 07.01.01
-<br/> 2. User will initiate action item next to Status.<br/> 3. System presents drop down with options of “Done”, “Requested”<br/> 4. User selects “Done” <br/> 5. System lets user know Task was updated and details can be found in the “Done” list view.|
+|Basic Flow| 1. System will present an action to edit Status with each task listed in US 07.01.01 <br/> 2. User will initiate action item next to Status.<br/> 3. System presents drop down with options of “Done”, “Requested”<br/> 4. User selects “Done” <br/> 5. System lets user know Task was updated and details can be found in the “Done” list view.|
 |Alternative Flow|  |
 |Exception Flow|  |
 
@@ -347,8 +345,7 @@ System filters list to only present tasks in status “Assigned”. The system p
 |Trigger | User selects “Task” in view from 6.01.02 (View my assigned tasks)|
 | Precondition |User has account and has assigned tasks.|
 | Postcondition|The task selected will now be set with status “Requested”    |
-|Basic Flow| 1. System will present an action to edit Status with each task listed in US 07.01.01 <br/> 2. User will initiate action item next to Status.<br/> 3. System presents drop down with options of “Done”, “Requested” <br/> 4. User selects “Requested” <br/> 5. System lets user know Task was updated and details can be found in the “Requested” list view and is now open for bids again. 
- |
+|Basic Flow| 1. System will present an action to edit Status with each task listed in US 07.01.01 <br/> 2. User will initiate action item next to Status.<br/> 3. System presents drop down with options of “Done”, “Requested” <br/> 4. User selects “Requested” <br/> 5. System lets user know Task was updated and details can be found in the “Requested” list view and is now open for bids again. |
 |Alternative Flow|  |
 |Exception Flow|  |
 
