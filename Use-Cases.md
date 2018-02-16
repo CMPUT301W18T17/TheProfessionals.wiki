@@ -25,11 +25,11 @@
 * [Use Case 08.01.01](#8.01.01)  Add task offline  
 * [Use Case 08.02.01](#8.02.01)  Edit task offline  
 * [Use Case 09.01.01](#9.01.01) Adding Photographs 
-* [Use Case 09.02.01] # TO ADD  
+* [Use Case 09.02.01](#9.02.01) View Attached Photographs 
 * [Use Case 09.03.01](#9.03.01) Photograph Size
-* [Use Case 10.01.01] # TO ADD  
-* [Use Case 10.02.01] # TO ADD  
-* [Use Case 10.03.01] # TO ADD
+* [Use Case 10.01.01](#10.01.01) Adding Location
+* [Use Case 10.02.01](#10.02.01) View the location of the task 
+* [Use Case 10.03.01](#10.03.01) Showing all the task nearby
 * [Use Case 11.01.01](#11.01.01) Block Task Provider
 * [Use Case 11.02.01](#11.02.01) Unblock Task Provider
 * [Use Case 11.03.01](#11.03.01) Edit Review
@@ -422,7 +422,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="10.03.01">**10.03.01**</a>  |
+| ID |   <a name="10.01.01">**10.01.01**</a>  |
 | Name |Adding Location|
 | Participating Actors|The Task Requester|
 |Goal |Allow Task Requester to specify a geo location to one of their tasks|
