@@ -215,7 +215,7 @@
 | Precondition | The user has at least one bidded task with requested or bidded state.|
 | Postcondition| If the user has any bidded tasks(on success), they will be displayed in the list with details. |
 |Basic Flow| 1. User clicks a view my tasks button <br/>2. System pick and display the user’s valid bidded tasks(whatever the bid is got refused by the requester or not and task with “requested” status will show up in the list first then those “bidded” ones), each with its title, requester username, status, lowest bid so far, and the user’s bid. <br/> &nbsp;&nbsp; 2.1. If the user clicks one of the tasks in the list, a detailed description with the task’s title, description, location on the map, status, task requester username, task requester profile, lowest bid so far, and the user’s bid will show up. <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.1 If the bid did not get refused by the requester, there will be a “cancel” button, so the provider can cancel the bidding and the requester will be informed(Before the requester accepts it). <br/> &nbsp;&nbsp;&nbsp;&nbsp; 2.1.2. If the user’s bid is not the lowest anymore, the user will be notified(the lowest bid will be displayed in red, send a notification etc.) and the user is allowed to change the monetary amount. <br/> |
-|Alternative Flow| 1. User can choose how to sort those tasks(By name, date, price…) |
+|Alternative Flow||
 |Exception Flow| 1. If the user does not have any bidded task(on failure), a “You currently do not have any valid tasks.” message will be displayed in a new window. <br/> 2. If the user input value is not convertible to a number, abandon it and prompts the user to enter a new value<br/>|
 
 | TYPE | DESCRIPTION|
@@ -241,7 +241,7 @@
 | Precondition | The user has bidded tasks |
 | Postcondition| On succeed, the user will see a list of his tasks with status “bidded” |
 |Basic Flow| 1. User clicks “View my bidded tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
-|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Alternative Flow||
 |Exception Flow| If the user does not have any bidded tasks, the user will see a window with “You currently do not have any bidded tasks”. |
 
 | TYPE | DESCRIPTION|
@@ -254,7 +254,7 @@
 | Precondition | User need to have at least one task in bidded status|
 | Postcondition| If succeed, the user can see the bids on that task |
 |Basic Flow| 1. User click a valid task <br/>2. User see task title, task description, task location on map, profile picture, task status and a list of bids on that task with the bidder’s username and monetary account.<br/>|
-|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Alternative Flow||
 |Exception Flow| |
 
 | TYPE | DESCRIPTION|
@@ -267,7 +267,7 @@
 | Precondition | |
 | Postcondition| If succeed, the user can accept a bid, the system will automatically send the task provider a notification, delete other bids and set the task’s status to assigned. |
 |Basic Flow| 1. The user clicks “Accept” option <br/>2. System accepts bid. <br/>3. System send sends notification to task Provider <br/>4. System clears any remaining bids on taks |
-|Alternative Flow| User can choose how to sort those tasks (By name, date, price…) |
+|Alternative Flow||
 |Exception Flow| |
 
 | TYPE | DESCRIPTION|
