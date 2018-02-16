@@ -525,6 +525,6 @@
 |Trigger | After the task is done, the user can click a button called “Rate The Provider” |
 | Precondition | The task is done |
 | Postcondition|1. If success, the review and rating will be posted <br/> 2. The average rating will be displayed as a number beside the user's name with the total number of reviews(For task provider is the average star that received and for task requester will be the average star that they give)<br/>|
-|Basic Flow| 1. The user clicks the “Rate The Provider” button  <br/> 2. The system presents the user with UI to rate (view stars) and add a comment review (maximum: 300 char) <br/> 2. The user enters input and rating <br/> 4. The user click save  <br/> 5. The system refreshes the UI with the rating saved <br/>|
+|Basic Flow| 1. The user clicks the “Rate The Provider” button  <br/> 2. The system presents the user with UI to rate (view stars) and add a comment review (maximum: 300 char) <br/> 3. The user enters input and rating <br/> 4. The user click save  <br/> 5. The system refreshes the UI with the rating saved <br/>|
 |Alternative Flow| 4.1 The user saves with out a rating <br/> 4.2 The system notifies the user that that  rating must be selected to save  |
 |Exception Flow| |
