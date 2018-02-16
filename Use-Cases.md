@@ -59,7 +59,7 @@
 |Trigger | User enters more than 30 characters while editing or adding a task. |
 | Precondition |User has account and is either editing an existing task or adding a new task.|
 | Postcondition|The Task title is at most 30 characters long.   |
-|Basic Flow|  1. System presents title field helper that tells user of character limit <br/> 2. User is inputting text and is just about to input the 31st character <br/>3. System does not allow user to input the 31st char by not allowing any keyboard input to reflect on the screen. |
+|Basic Flow|  1. System presents title field helper that tells user of character limit "Title (max 30 characters)" <br/> 2. User is inputting text and is just about to input the 31st character <br/>3. System does not allow user to input the 31st char by not allowing any keyboard input to reflect on the screen. |
 |Alternative Flow||
 |Exception Flow| |
 
@@ -72,7 +72,7 @@
 |Trigger | User enters more than 300 characters while editing or adding a task. |
 | Precondition |User has account and is either editing an existing task or adding a new task.|
 | Postcondition|The Task title is at most 300 characters long.   |
-|Basic Flow|  1. System presents description field helper that tells user of character limit <br/> 2. User is inputting text and is just about to input the 301st character <br/>3. System does not allow user to input the 301st char by not allowing any keyboard input to reflect on the screen. |
+|Basic Flow|  1. System presents description field helper that tells user of character limit "Description (max 300 characters)"<br/> 2. User is inputting text and is just about to input the 301st character <br/>3. System does not allow user to input the 301st char by not allowing any keyboard input to reflect on the screen. |
 |Alternative Flow||
 |Exception Flow| |
 
