@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/asserts/Project_Timeline_Feb15.pdf)
+[file](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/asserts/Project_Timeline_Feb15.pdf)
