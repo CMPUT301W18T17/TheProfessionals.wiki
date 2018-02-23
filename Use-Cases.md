@@ -47,7 +47,7 @@
 | Precondition |Task Requester has an account and wants to create a task. |
 | Postcondition|A task is created with status “Requested”.|
 |Basic Flow|1. System provides space for task requester to enter <br/>“Title”, “Description”, “Location”, “Date”  and UI to add a photo. <br/>2. System implements [Use Case 01.01.02](#01.01.02) and [Use Case 01.01.03](#01.01.03) while Task requester enters Title, Description, Location, and Date<br/>3. Task requester selects “Add Task” button.<br/>4. System notifies task requester that Task is successfully created <br/>and task requester is redirected back to Task List view|
-|Alternative Flow|2.1 Task requester clicks “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
+|Alternative Flow|2.1 Task requester selects “Add photo”<br/>2.2 System shows native android UI for adding photo<br/>2.3 Task requester selects photo and follows the native prompts to add it.<br/>2.4 System shows UI for entering fields with photo shown|
 |Exception Flow|*Essential field exception:*<br/>3.1 System notifies task requester which essential field must be filled out.<br/>3.2 Ask requester fills out Information|
 
 | TYPE | DESCRIPTION|
@@ -150,9 +150,9 @@
 |Trigger | Clicked on "Sign Up” button|
 | Precondition |User has a name, an username and contact information (email and phone) |
 | Postcondition|An account is made for user with an unique user name and contact information in place.|
-|Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
+|Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User selects 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
 |Alternative Flow|*User Does Not Select a Photo*<br/>2. User fills in real name, user name, email and phone. However, no photo is selected.  <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a default photo.  <br/><br/> *User cancels* <br/> 1. System provides space for the user to fill in - real name, user name, email and phone. <br/> 2. User press “Cancel” button <br/> 3. System brings user back to main login page|
-|Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
+|Exception Flow| *Invalid Input exception:*  <br/> 3. User selects the button “Sign Up” <br/> &nbsp;&nbsp; 3.1. System highlights any essential field that is left blank or in wrong format <br/> &nbsp;&nbsp; 3.2. User fills out info and goes back to step 3 <br/><br/>*Unique username exception:* <br/>3. User selects the button “Sign Up” <br/> &nbsp; 3.1. System highlights username field and informs user that the username chosen is not available<br/> &nbsp; 3.2. User picks a username and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User selects 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -163,9 +163,9 @@
 |Trigger | User selected the option “Edit Profile”|
 | Precondition |User has logged into his/her account and has contact information. |
 | Postcondition|User’s account’s contact information and/or profile picture are updated|
-|Basic Flow|  1. System provides space for contact info (email and phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User clicks “SAVE” button <br/>4. System notifies user about the updated user information and directs user back to main page  |
-|Alternative Flow| *User edits profile picture* <br/>2. User types in new contact information in corresponding fields and/or clicks on profile picture<br/> &nbsp;&nbsp; 2.1. System allows user to select a photo and brings user back to the editing page with the new photo in place. <br/> &nbsp;&nbsp; 2.2. Goes back to step 3 in basic flow. <br/><br/>*User Cancels* <br/> 1. System provides space for contact info (email and phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
-|Exception Flow| *Invalid Input*<br/>3. User clicks “SAVE” button <br/> &nbsp;&nbsp; 3.1. System highlights any field that is empty or in the wrong format <br/> &nbsp;&nbsp; 3.2. User edits info and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User clicks on 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.||
+|Basic Flow|  1. System provides space for contact info (email and phone number), but not username. <br/>2. User types in new contact information in corresponding fields <br/>3. User selects save. <br/>4. System notifies user about the updated user information and directs user back to main page  |
+|Alternative Flow| *User edits profile picture* <br/>2. User types in new contact information in corresponding fields and/or selects profile picture<br/> &nbsp;&nbsp; 2.1. System allows user to select a photo and brings user back to the editing page with the new photo in place. <br/> &nbsp;&nbsp; 2.2. Goes back to step 3 in basic flow. <br/><br/>*User Cancels* <br/> 1. System provides space for contact info (email and phone number), but not username. <br/> 2. User selects back button. <br/> 3. System directs user to previous page.|
+|Exception Flow| *Invalid Input*<br/>3. User selects 'save'. <br/> &nbsp;&nbsp; 3.1. System highlights any field that is empty or in the wrong format <br/> &nbsp;&nbsp; 3.2. User edits info and goes back to step 3 <br/><br/>*Photo Too Big exception:* <br/>2. User fills in real name, user name, email and phone. User selects 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/>  &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page and informs the user that the picture is too big and is not under 65536 bytes. <br/> &nbsp;&nbsp; 2.4. User is allowed to choose another photo and goes back to step 2 of basic flow.||
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -173,7 +173,7 @@
 | Name |Retrieve Contact Info of Shown Username|
 | Participating Actors|Users|
 |Goal |Retrieve contact information of another user|
-|Trigger | User clicks on another user’s name and selects “Contact Info”.|
+|Trigger | User selects another user’s name and selects “Contact Info”.|
 | Precondition |Another username is shown to current user |
 | Postcondition|User sees another user’s contact info.|
 |Basic Flow|  1. System shows the contact info of selected user. <br/> 2. User selects back button. <br/> 3. System brings user back to original view |
@@ -201,7 +201,7 @@
 |Trigger | User click a “place bid” button on view task detail window|
 | Precondition | There is at least one available(in requested or bidded status) task for bidding.|
 | Postcondition| If the task provider made a valid bidding, send the task requester a notification.|
-|Basic Flow| 1. A new window will show up and prompts the user to enter a monetary amount. <br/> 2. The user inputs the amount <br/> 3. User clicks “place bid” button <br/> 4. System updates bid list on task.|
+|Basic Flow| 1. A new window will show up and prompts the user to enter a monetary amount. <br/> 2. The user inputs the amount <br/> 3. User selects “place bid” <br/> 4. System updates bid list on task.|
 |Alternative Flow| _User declines actions_  <br/> 3.1. The user does not want to enter anything, the user can go back to the view task detail window |
 |Exception Flow| |
 
@@ -240,7 +240,7 @@
 |Trigger | User click a view my bidded tasks button |
 | Precondition | The user has bidded tasks |
 | Postcondition| The user will see a list of his tasks with status “bidded” |
-|Basic Flow| 1. User clicks “View my bid on tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
+|Basic Flow| 1. User selects “View my bid on tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
 |Alternative Flow||
 |Exception Flow| _Empty bid view_  <br/> 2.1 The user will see a window with “You currently do not have any bidded tasks”. |
 
@@ -263,7 +263,7 @@
 | Name | Accept Bid |
 | Participating Actors| Task Requester |
 |Goal | User accepts a bid |
-|Trigger | User clicks an “Accept” button on the US 05.05.01 bid list |
+|Trigger | User selects “Accept” on the US 05.05.01 bid list |
 | Precondition | There is at least one bid on the task|
 | Postcondition| Task’s status  is set to assigned and task provider bidder is notified. |
 |Basic Flow| 1. System sends notification to task Provider, sets status of task to "Assigned", and clears any remaining bids on task |
@@ -320,7 +320,7 @@
 | Precondition |User has account and has tasks under status “Assigned” or “Done”|
 | Postcondition|User will be presented with details of the task assigned to him/her |
 |Basic Flow| 1. System will present detailed view of task, with  “Title”, “Description”, Requester user name, “Status”, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/> 2. User swipes left to close Task details<br/> 3. System presents list where user had originally clicked the item.|
-|Alternative Flow|*View Requester*<br/> 2.1a. User clicks Requester user name <br/> 2.2a System proceeds to US 03.03.01 <br/><br/>  *View Geo-location* <br/> 2.1b. User selects geo-location action item <br/> 2.2b. System proceeds to  US 10.02.01 <br/><br/>  *View Photo (large image)* <br/> 2.1c. User clicks on image <br/> 2.2c.  System proceeds  to US 09.02.01|
+|Alternative Flow|*View Requester*<br/> 2.1a. User selects Requester user name <br/> 2.2a System proceeds to US 03.03.01 <br/><br/>  *View Geo-location* <br/> 2.1b. User selects geo-location action item <br/> 2.2b. System proceeds to  US 10.02.01 <br/><br/>  *View Photo (large image)* <br/> 2.1c. User selects image <br/> 2.2c.  System proceeds  to US 09.02.01|
 |Exception Flow| |
 
 | TYPE | DESCRIPTION|
@@ -425,7 +425,7 @@
 | Precondition |User is trying to create a new task or to edit a exist task.|
 | Postcondition|System saves the location as part of additional details.|
 |Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.System recognize and save the information of location, it will show the detail of the location on the mini-map.|
-|Alternative Flow|1. User clicks on the mini-map directly to show the information about his/her location.<br/>2.The system recognizes and save the information as the part of the task’s details after user click the add/edit button.|
+|Alternative Flow|1. User selects the mini-map directly to show the information about his/her location.<br/>2.The system recognizes and save the information as the part of the task’s details after user click the add/edit button.|
 |Exception Flow|1. User enters an invalid location. 2. Interface pops a message “Address not found."|
 
 | TYPE | DESCRIPTION|
@@ -437,7 +437,7 @@
 |Trigger |Click on the map when viewing a task.|
 | Precondition |The user is currently viewing a task.|
 | Postcondition||
-|Basic Flow|1. User clicks the on the map on the view page.<br/>2. System shows the enlarged map which has the location graphically and a textual location address.|
+|Basic Flow|1. User selects the map on the view page.<br/>2. System shows the enlarged map which has the location graphically and a textual location address.|
 |Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
 |Exception Flow|If there is no information of the location for this task then there will be no informations will be shown in this interface except the title of the task.|
 
@@ -520,6 +520,6 @@
 |Trigger | User can select the “Rate The Provider” option.|
 | Precondition | The task is done |
 | Postcondition| Review and rating will be posted with the average rating and the total number of review as numbers beside the user's name.|
-|Basic Flow| 1. The user selects the “Rate The Provider” option.  <br/> 2. The system presents the user with UI to rate and add a comment review (maximum: 300 char) <br/> 3. The user enters review and rating <br/> 4. The user clicks save.  <br/> 5. The system refreshes the UI with the new rating saved <br/>|
+|Basic Flow| 1. The user selects the “Rate The Provider” option.  <br/> 2. The system presents the user with UI to rate and add a comment review (maximum: 300 char) <br/> 3. The user enters review and rating <br/> 4. The user selects save.  <br/> 5. The system refreshes the UI with the new rating saved <br/>|
 |Alternative Flow| *User Cancels* <br/> 2. User selects the 'back' option and is redirected to the previous page. <br/> *No rating* <br/> 4.1 The user saves without a rating <br/> 4.2 The system notifies the user to have a rating. |
 |Exception Flow| |
