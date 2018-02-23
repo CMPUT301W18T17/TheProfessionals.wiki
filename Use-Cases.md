@@ -1,40 +1,40 @@
-* [Use Case 01.01.01](#1.01.01) Create a task 
-* [Use Case 01.01.02](#01.01.02) Max Task Title Validation
-* [Use Case 01.01.03](#01.01.03) Max Task Description Validation
-* [Use Case 01.02.01](#1.02.01) View Created Tasks 
-* [Use Case 01.03.01](#1.03.01) Edit a task
-* [Use Case 01.04.01](#1.04.01) Delete a task  
-* [Use Case 02.01.01](#2.01.01) Set Task Status
-* [Use Case 02.02.01](#2.02.01) Task Status   
-* [Use Case 03.01.01](#3.01.01) Create a Profile
-* [Use Case 03.02.01](#3.02.01) Edit Profile
-* [Use Case 03.03.01](#3.03.01) Retrieve Contact Info  
-* [Use Case 04.01.01 & 04.02.01 (combined)](#4.01.01&4.02.01) Search  
-* [Use Case 05.01.01](#05.01.01) Task Provider Bidding (Task Provider)
-* [Use Case 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
-* [Use Case 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
-* [Use Case 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
-* [Use Case 05.05.01](#05.05.01)View Bids On One Task (Task Requester)
-* [Use Case 05.06.01](#05.06.01)Accept Bid (Task Requester)
-* [Use Case 05.07.01](#05.07.01)Decline Bid (Task Requester)
-* [Use Case 06.01.01](#6.01.01) View my assigned task list (provider)
-* [Use Case 06.02.01](#6.02.01) View my assigned Task List (requester)  
-* [Use Case 06.03.01](#6.03.01) View Task Details  
-* [Use Case 07.01.01](#7.01.01) Change my task status (Done)  
-* [Use Case 07.02.01](#7.02.01)   Change my task status (Requested)  
-* [Use Case 08.01.01](#8.01.01)  Add task offline  
-* [Use Case 08.02.01](#8.02.01)  Edit task offline  
-* [Use Case 09.01.01](#9.01.01) Adding Photographs 
-* [Use Case 09.02.01](#9.02.01) View Attached Photographs 
-* [Use Case 09.03.01](#9.03.01) Photograph Size
-* [Use Case 10.01.01](#10.01.01) Adding Location
-* [Use Case 10.02.01](#10.02.01) View the location of the task 
-* [Use Case 10.03.01](#10.03.01) Showing all the task nearby
-* [Use Case 11.01.01](#11.01.01) Block Task Provider
-* [Use Case 11.02.01](#11.02.01) Unblock Task Provider
-* [Use Case 11.03.01](#11.03.01) Edit Review
-* [Use Case 11.04.01](#11.04.01) Review Notification 
-* [Use Case 11.05.01](#11.05.01) Add Review (Task Requester)
+* [Use case 1: Related User Story: US 01.01.01](#1.01.01) Create a task 
+* [Use case 2: Related User Story: US 01.01.02](#01.01.02) Max Task Title Validation
+* [Use case 3: Related User Story: US 01.01.03](#01.01.03) Max Task Description Validation
+* [Use case 4: Related User Story: US 01.02.01](#1.02.01) View Created Tasks 
+* [Use case 5: Related User Story: US 01.03.01](#1.03.01) Edit a task
+* [Use case 6: Related User Story: US 01.04.01](#1.04.01) Delete a task  
+* [Use case 7: Related User Story: US 02.01.01](#2.01.01) Set Task Status
+* [Use case 8: Related User Story: US 02.02.01](#2.02.01) Task Status   
+* [Use case 9: Related User Story: US 03.01.01](#3.01.01) Create a Profile
+* [Use case 10: Related User Story: US 03.02.01](#3.02.01) Edit Profile
+* [Use case 11: Related User Story: US 03.03.01](#3.03.01) Retrieve Contact Info  
+* [Use case 12: Related User Story: US 04.01.01 & 04.02.01 (combined)](#4.01.01&4.02.01) Search  
+* [Use case 13: Related User Story: US 05.01.01](#05.01.01) Task Provider Bidding (Task Provider)
+* [Use case 14: Related User Story: US 05.02.01](#05.02.01) View My Bidded Tasks (Task Provider)
+* [Use case 15: Related User Story: US 05.03.01](#05.03.01) Notification of Bidding (Task Requester)
+* [Use case 16: Related User Story: US 05.04.01](#05.04.01) View Bidded Tasks (Task Requester)
+* [Use case 17: Related User Story: US 05.05.01](#05.05.01)View Bids On One Task (Task Requester)
+* [Use case 18: Related User Story: US 05.06.01](#05.06.01)Accept Bid (Task Requester)
+* [Use case 19: Related User Story: US 05.07.01](#05.07.01)Decline Bid (Task Requester)
+* [Use case 20: Related User Story: US 06.01.01](#6.01.01) View my assigned task list (provider)
+* [Use case 21: Related User Story: US 06.02.01](#6.02.01) View my assigned Task List (requester)  
+* [Use case 22: Related User Story: US 06.03.01](#6.03.01) View Task Details  
+* [Use case 23: Related User Story: US 07.01.01](#7.01.01) Change my task status (Done)  
+* [Use case 24: Related User Story: US 07.02.01](#7.02.01)   Change my task status (Requested)  
+* [Use case 25: Related User Story: US 08.01.01](#8.01.01)  Add task offline  
+* [Use case 26: Related User Story: US 08.02.01](#8.02.01)  Edit task offline  
+* [Use case 27: Related User Story: US 09.01.01](#9.01.01) Adding Photographs 
+* [Use case 28: Related User Story: US 09.02.01](#9.02.01) View Attached Photographs 
+* [Use case 29: Related User Story: US 09.03.01](#9.03.01) Photograph Size
+* [Use case 30: Related User Story: US 10.01.01](#10.01.01) Adding Location
+* [Use case 31: Related User Story: US 10.02.01](#10.02.01) View the location of the task 
+* [Use case 32: Related User Story: US 10.03.01](#10.03.01) Showing all the task nearby
+* [Use case 33: Related User Story: US 11.01.01](#11.01.01) Block Task Provider
+* [Use case 34: Related User Story: US 11.02.01](#11.02.01) Unblock Task Provider
+* [Use case 35: Related User Story: US 11.03.01](#11.03.01) Edit Review
+* [Use case 36: Related User Story: US 11.04.01](#11.04.01) Review Notification 
+* [Use case 37: Related User Story: US 11.05.01](#11.05.01) Add Review (Task Requester)
 
 
 | TYPE | DESCRIPTION|
