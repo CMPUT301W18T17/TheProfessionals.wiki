@@ -147,7 +147,7 @@
 | Name |Create a Profile  |
 | Participating Actors|Users|
 |Goal |Profile created for the user with contact information (email and phone)|
-|Trigger | Clicked on "Sign Up” button|
+|Trigger | User selects "Sign Up”|
 | Precondition |User has a name, an username and contact information (email and phone) |
 | Postcondition|An account is made for user with an unique user name and contact information in place.|
 |Basic Flow|  1. System provides space for the user to fill in - real name, user name, email, profile photo and phone. <br/>2. User fills in real name, user name, email and phone. User selects 'add a photo' option<br/> &nbsp;&nbsp; 2.1. System gives the user the option to choose a photo. <br/> &nbsp;&nbsp; 2.2. User chooses a photo <br/> &nbsp;&nbsp; 2.3. System brings user back to the 'Sign Up' page with the chosen picture in place. <br/>3. User selects the button "Sign Up”<br/>4. System notifies the user that account/profile is created. <br/>5. System directs user to the main menu with the user already logged in into this specific account, with a selected photo. |
@@ -198,7 +198,7 @@
 | Name | Task Provider Bidding|
 | Participating Actors|Task Provider|
 |Goal |Allow task provider to place a bidding |
-|Trigger | User click a “place bid” button on view task detail window|
+|Trigger | User selects a “place bid” button on view task detail window|
 | Precondition | There is at least one available(in requested or bidded status) task for bidding.|
 | Postcondition| If the task provider made a valid bidding, send the task requester a notification.|
 |Basic Flow| 1. A new window will show up and prompts the user to enter a monetary amount. <br/> 2. The user inputs the amount <br/> 3. User selects “place bid” <br/> 4. System updates bid list on task.|
@@ -211,7 +211,7 @@
 | Name | View My Bidded Tasks|
 | Participating Actors| Task Provider|
 |Goal |Showing a list of tasks which are in requested or bidded status with details |
-|Trigger | User click a view my tasks button. |
+|Trigger | User selects 'view my tasks' |
 | Precondition | The user has at least one bidded task with requested or bidded state.|
 | Postcondition| If the user has any bidded tasks(on success), they will be displayed in the list with details. |
 |Basic Flow|1. System presents the user’s valid bidded tasks, each with its title, requester username, status, lowest bid so far, and the user’s bid. |
@@ -227,7 +227,7 @@
 |Trigger | Any of the user’s tasks be bid on. |
 | Precondition | 1. The user has at least one valid (can be bidded on) task.<br/> 2. A task provider bidded on that task.<br/> |
 | Postcondition| |
-|Basic Flow| 1. The system will notify the user with a message that a bid has been placed <br/>2. The user can click a “OK” option to close the notification dialog box |
+|Basic Flow| 1. The system will notify the user with a message that a bid has been placed <br/>2. The user can select an “OK” option to close the notification dialog box |
 |Alternative Flow| |
 |Exception Flow| |
 
@@ -237,7 +237,7 @@
 | Name | View Bidded Tasks |
 | Participating Actors| Task Requester |
 |Goal |View a list of bidded tasks|
-|Trigger | User click a view my bidded tasks button |
+|Trigger | User selects view my bidded tasks |
 | Precondition | The user has bidded tasks |
 | Postcondition| The user will see a list of his tasks with status “bidded” |
 |Basic Flow| 1. User selects “View my bid on tasks” option <br/>2. User will see a list of his tasks with status “bidded” <br/>|
@@ -319,7 +319,7 @@
 |Trigger | User select a task within the list from  the US  “View my Task list” |
 | Precondition |User has account and has tasks under status “Assigned” or “Done”|
 | Postcondition|User will be presented with details of the task assigned to him/her |
-|Basic Flow| 1. System will present detailed view of task, with  “Title”, “Description”, Requester user name, “Status”, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/> 2. User swipes left to close Task details<br/> 3. System presents list where user had originally clicked the item.|
+|Basic Flow| 1. System will present detailed view of task, with  “Title”, “Description”, Requester user name, “Status”, the bid amount, photo (if attached), address(if provided), and geo-location action item (if provided). <br/> 2. User swipes left to close Task details<br/> 3. System presents list where user had originally selected the item.|
 |Alternative Flow|*View Requester*<br/> 2.1a. User selects Requester user name <br/> 2.2a System proceeds to US 03.03.01 <br/><br/>  *View Geo-location* <br/> 2.1b. User selects geo-location action item <br/> 2.2b. System proceeds to  US 10.02.01 <br/><br/>  *View Photo (large image)* <br/> 2.1c. User selects image <br/> 2.2c.  System proceeds  to US 09.02.01|
 |Exception Flow| |
 
@@ -395,12 +395,12 @@
 | Name | View Attached Photographs|
 | Participating Actors|User|
 |Goal |Allow the task requester or the task provider to view any attached photograph for a task.|
-|Trigger | The task requester or the task provider click on the photograph attached to the task. |
+|Trigger | The task requester or the task provider selects the photograph attached to the task. |
 | Precondition | The general user have access to attached photographs to the task.|
 | Postcondition| Photographs are shown to user|
-|Basic Flow|  1.User click on the photograph on the detailed Task UI <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. |
+|Basic Flow|  1.User selects the photograph on the detailed Task UI <br/>2.The user interface change from provider view Task/requester view Task to provider view Task Photo/requester view Task Photo which only display the task title and the photo. |
 |Alternative Flow| |
-|Exception Flow|If there is no photograph for this task there will be no reaction by clicking the blank photo field since it was optional when task Requester create a task.|
+|Exception Flow|If there is no photograph for this task there will be no reaction by selecting the blank photo field since it was optional when task Requester create a task.|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -424,8 +424,8 @@
 |Trigger |1. On creation (see US 01.01.01 task creation--- Basic flow 2)<br/> 2.On edit (see US 02.01.01 --- Basic flow 3.4)|
 | Precondition |User is trying to create a new task or to edit a exist task.|
 | Postcondition|System saves the location as part of additional details.|
-|Basic Flow|1.User click on the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user click the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.System recognize and save the information of location, it will show the detail of the location on the mini-map.|
-|Alternative Flow|1. User selects the mini-map directly to show the information about his/her location.<br/>2.The system recognizes and save the information as the part of the task’s details after user click the add/edit button.|
+|Basic Flow|1.User selects the blank with the hint “Address/Location(optional)” to input their location or edit an existing one.<br/>2. System recognize what the user typed or changed in the blank after user selects the add/edit button.<br/>3.System save the original address or save the changes as the part of the task’s details.<br/>4.System recognize and save the information of location, it will show the detail of the location on the mini-map.|
+|Alternative Flow|1. User selects the mini-map directly to show the information about his/her location.<br/>2.The system recognizes and save the information as the part of the task’s details after user selects the add/edit button.|
 |Exception Flow|1. User enters an invalid location. 2. Interface pops a message “Address not found."|
 
 | TYPE | DESCRIPTION|
@@ -434,11 +434,11 @@
 | Name |View the location of the task|
 | Participating Actors|Task requester or Task provider|
 |Goal |Allow the task requester or provider to check the location of the task in a new interface.|
-|Trigger |Click on the map when viewing a task.|
+|Trigger |User selects the map when viewing a task.|
 | Precondition |The user is currently viewing a task.|
 | Postcondition||
 |Basic Flow|1. User selects the map on the view page.<br/>2. System shows the enlarged map which has the location graphically and a textual location address.|
-|Alternative Flow|1. User can also click on the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user click the add/edit button.|
+|Alternative Flow|1. User can also select the mini-map directly to show the information about his/her location.<br/>2.The system will still recognize and save the information as the part of the task’s details after user selects add/edit .|
 |Exception Flow|If there is no information of the location for this task then there will be no informations will be shown in this interface except the title of the task.|
 
 
@@ -448,10 +448,10 @@
 | Name |Showing tasks nearby|
 | Participating Actors|Task provider|
 |Goal |Show all tasks nearby the task provider within 5 km|
-|Trigger |Click the location icon which located at the bottom line|
+|Trigger |Task provider selects the location icon which located at the bottom line|
 | Precondition ||
 | Postcondition|All tasks within 5km are shown.|
-|Basic Flow|1.  System shows all tasks within 5km on map with user’s current location as the centre.<br/>2. User can select a task by click on it in the map and it will change the interface to the information of the task.|
+|Basic Flow|1.  System shows all tasks within 5km on map with user’s current location as the centre.<br/>2. User can select a task by selecting it in the map and it will change the interface to the information of the task.|
 |Alternative Flow||
 |Exception Flow||
 
