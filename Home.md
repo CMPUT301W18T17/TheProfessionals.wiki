@@ -16,9 +16,9 @@ Project Part 2 Deliverables
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Terms--and-Copyright-Notice)
 
 Project Part 3 Deliverables
-* [Use Case Updates from Project 2 Feedback](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases) * [UML (Broken into 3)(https://github.com/CMPUT301W18T17/TheProfessionals/wiki/UML)
-* Current Structure for Testing (https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
-* Entity Classes (https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main/java/professional/team17/com/professional)
+* [Use Case Updates from Project 2 Feedback](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Use-Cases) * [UML (Broken into 3)](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/UML)
+* [Current Structure for Testing] (https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
+* [Entity Classes](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main/java/professional/team17/com/professional)
 
 
 
