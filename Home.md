@@ -24,5 +24,14 @@ Project Part 3 Deliverables
 * [Current Structure for Testing](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
 * [Entity Classes](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main/java/professional/team17/com/professional)
 
+Project Part 4 Deliverables
+* TA Feedback
+* Code base for prototype
+* Javadoc
+* Unit/Intent Test Cases
+* Updated Diagrams
+* Updated Release Plan
+* Reuse Statement
+
 
 
