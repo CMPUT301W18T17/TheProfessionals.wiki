@@ -31,7 +31,7 @@ Project Part 4 Deliverables
 * Unit/Intent Test Cases
 * Updated Diagrams
 * Updated Release Plan
-* Reuse Statement
+* [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
 
 
 
