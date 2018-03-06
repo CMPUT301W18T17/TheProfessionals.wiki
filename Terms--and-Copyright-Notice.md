@@ -16,6 +16,17 @@ This is the job required by the [requester](#r1) and fulfilled by the [provider]
 1. _Bids_ (required with status "Bidded") - System creates with each bid on action of Provider.   
 1. _Accepted bid_ (required with status "Assigned") - Requester selects from Bids. 
 
+
+A provider can only see a task that is in:  
+    1. Status: Requested.  
+    1. Status: Bidded  
+    1. Status: Assigned and assigned to that provider  
+    1. Status: Done and assigned to that provider . 
+
+
+A requester may only:  
+   1. Edit/Delete their task if it is in Status: Requested . 
+
 #### Bid 
 A bid is placed by the provider on  task and managed by the requester. A provider may only have one active bid on a task at any given time. A bid holds the following:
 1. _Provider name_ - automatically created when a provider places a bid. 
