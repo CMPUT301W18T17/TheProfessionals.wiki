@@ -27,7 +27,7 @@ Project Part 3 Deliverables
 Project Part 4 Deliverables
 * TA Feedback
 * Code base for prototype
-* [Javadoc] (https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
+* [Javadoc](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
 * Unit/Intent Test Cases
 * Updated Diagrams
 * Updated Release Plan
