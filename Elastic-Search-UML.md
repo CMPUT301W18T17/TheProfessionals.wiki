@@ -1,1 +1,1 @@
-![](https://github.com/zhipeng4/doc/blob/master/elasticsearch.png?raw=true)
+![](https://github.com/zhipeng4/doc/blob/master/download%20(123).png?raw=true)
