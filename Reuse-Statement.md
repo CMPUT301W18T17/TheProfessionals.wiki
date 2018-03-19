@@ -1,4 +1,5 @@
 Credit for code adapted from outside sources.
+
 | |
 | -------------------------------------------------------------------------- |
 | Mitch Tabian's Google Maps & Google Places Course URLs: https://codingwithmitch.com/courses/google-maps-google-places/
