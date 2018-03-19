@@ -28,13 +28,12 @@ Project Part 4 Deliverables
 * TA Feedback is addressed below. As noted in the email, we implemented controllers in the UML, with intent to fully implement in code in project 5. 
 * [Code base for prototype](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main)
 * [Javadoc](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
-* [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
-* Intent Test Cases
+* [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
+* [Intent Test Cases](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
 * Updated Diagrams 
     * [Entities](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Entities-UML)
     * [ElasticSearch](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Elastic-Search-UML)
     * [Main](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Main-UML)
 * Updated Release Plan - still on schedule
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
-
 
