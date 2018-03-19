@@ -31,8 +31,10 @@ Project Part 4 Deliverables
 * [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
 * Intent Test Cases
 * Updated Diagrams 
+    * [Entities](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Entities-UML)
+    * [ElasticSearch](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Elastic-Search-UML)
+    * [Main](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Main-UML)
 * Updated Release Plan - still on schedule
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
-
 
 
