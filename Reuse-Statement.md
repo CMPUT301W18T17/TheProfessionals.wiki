@@ -1,4 +1,5 @@
-* Credit for code adapted from outside sources.
+Credit for code adapted from outside sources.
+
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.01.01">**1.01.01**</a>  |
