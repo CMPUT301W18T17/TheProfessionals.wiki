@@ -25,8 +25,8 @@ Project Part 3 Deliverables
 * [Entity Classes](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main/java/professional/team17/com/professional)
 
 Project Part 4 Deliverables
-* TA Feedback
-* Code base for prototype
+* TA Feedback is addressed below. As noted in the email, we implemented controllers in the UML, with intent to fully implement in code in project 5. 
+* [Code base for prototype](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main)
 * [Javadoc](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
 * Unit/Intent Test Cases
 * Updated Diagrams
