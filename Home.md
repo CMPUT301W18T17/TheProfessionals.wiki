@@ -30,7 +30,7 @@ Project Part 4 Deliverables
 * [Javadoc](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
 * Unit/Intent Test Cases
 * Updated Diagrams
-* Updated Release Plan
+* Updated Release Plan - still on schedule
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
 
 
