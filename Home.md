@@ -28,8 +28,9 @@ Project Part 4 Deliverables
 * TA Feedback is addressed below. As noted in the email, we implemented controllers in the UML, with intent to fully implement in code in project 5. 
 * [Code base for prototype](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/main)
 * [Javadoc](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/Docs/javadocs)
-* Unit/Intent Test Cases
-* Updated Diagrams
+* [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
+* Intent Test Cases
+* Updated Diagrams 
 * Updated Release Plan - still on schedule
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
 
