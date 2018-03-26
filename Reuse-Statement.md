@@ -6,4 +6,5 @@ Credit for code adapted from outside sources.
 | **2. Android ListView with different layouts for each row URLs:**<br/> --- https://stackoverflow.com/questions/4777272/android-listview-with-different-layouts-for-each-row<br/> Accessed: March 11, 2018|
 | **3. Jest URL:**<br/> --- https://github.com/searchbox-io/Jest/tree/master/jest-droid<br/> Accessed: March 11, 2018|
 | **4. ElasticSearch License:**<br/> --- https://creativecommons.org/licenses/by-nc-nd/3.0/<br/> Accessed: March 11, 2018|
-
+| **5.  Help with Enums:**<br/> --- https://stackoverflow.com/questions/8157755/how-to-convert-enum-value-to-int
+<br/> Accessed: March 25, 2018|
