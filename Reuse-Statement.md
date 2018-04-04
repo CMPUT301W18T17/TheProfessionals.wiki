@@ -12,3 +12,4 @@ Credit for code adapted from outside sources.
 | **8. Help with Listeners:**<br/> --- https://guides.codepath.com/android/Creating-Custom-Listeners <br/> Accessed: March 29, 2018| 
 | **9. Help with online connectctivty :**<br/> --- https://stackoverflow.com/questions/9570237/android-check-internet-connection<br/> Accessed: March 29, 2018| 
 | **10. Google's PlaceCompleteAdapter :**<br/> --- https://github.com/googlesamples/android-play-places/tree/master/PlaceCompleteAdapter <br/> Accessed: March 31, 2018| 
+| **11. Recycler View - Item listeners method (Hugo Visser) :**<br/> ---https://www.littlerobots.nl/blog/Handle-Android-RecyclerView-Clicks/<br/> Accessed: April 3, 2018| 
