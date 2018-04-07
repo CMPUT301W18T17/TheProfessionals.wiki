@@ -37,3 +37,8 @@ Project Part 4 Deliverables
 * Updated Release Plan - still on schedule
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
 
+Project Part 4 Deliverables
+* Javadoc - coming soon
+* [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
+* [Intent Test Cases](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
+* [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
