@@ -30,9 +30,9 @@
 * [Use case 30: Related User Story: US 10.01.01](#10.01.01) Adding Location
 * [Use case 31: Related User Story: US 10.02.01](#10.02.01) View the location of the task 
 * [Use case 32: Related User Story: US 10.03.01](#10.03.01) Showing all the task nearby
-* [Use case 33: Related User Story: US 11.03.01](#11.03.01) Edit Review
-* [Use case 34: Related User Story: US 11.04.01](#11.04.01) Review Notification 
-* [Use case 35: Related User Story: US 11.05.01](#11.05.01) Add Review (Task Requester)
+* [Use case 33: Related User Story: US 11.01.01](#11.01.01) Edit Review
+* [Use case 34: Related User Story: US 11.02.01](#11.02.01) Review Notification 
+* [Use case 35: Related User Story: US 11.03.01](#11.03.01) Add Review (Task Requester)
 
 
 | TYPE | DESCRIPTION|
