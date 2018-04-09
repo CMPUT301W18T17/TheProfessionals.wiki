@@ -105,7 +105,6 @@ This allows a task to be represented with a marker on the map. It has three diff
 To help build trust between our task providers and requesters, we feature the following functionalities
 * **Profile photos** - This allows a user to upload a photo what will be displayed next to their contact info.  
 * **Rating and Reviews** - This allows the task requester to review a task providers after a task status has been set to "Done"  
-* **Blocking** - This allows a Task Requester to block a task provider from from seeing their tasks and prevents them from bidding on them.  
 
 <br /> <br /> <br /> 
 
