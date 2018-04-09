@@ -42,4 +42,4 @@ Project Part 5 Deliverables
 * [Unit Tests](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/test/java/professional/team17/com/professional)
 * [Intent Test Cases](https://github.com/CMPUT301W18T17/TheProfessionals/tree/master/app/src/androidTest/java/professional/team17/com/professional)
 * [Reuse Statement](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Reuse-Statement)
-* [Main UML class diagram](https://github.com/CMPUT301W18T17/TheProfessionals/wiki/Main-UML)
+* [Main UML class diagram](https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/Docs/UMLclassdiagram.png)
