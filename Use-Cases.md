@@ -30,11 +30,9 @@
 * [Use case 30: Related User Story: US 10.01.01](#10.01.01) Adding Location
 * [Use case 31: Related User Story: US 10.02.01](#10.02.01) View the location of the task 
 * [Use case 32: Related User Story: US 10.03.01](#10.03.01) Showing all the task nearby
-* [Use case 33: Related User Story: US 11.01.01](#11.01.01) Block Task Provider
-* [Use case 34: Related User Story: US 11.02.01](#11.02.01) Unblock Task Provider
-* [Use case 35: Related User Story: US 11.03.01](#11.03.01) Edit Review
-* [Use case 36: Related User Story: US 11.04.01](#11.04.01) Review Notification 
-* [Use case 37: Related User Story: US 11.05.01](#11.05.01) Add Review (Task Requester)
+* [Use case 33: Related User Story: US 11.03.01](#11.03.01) Edit Review
+* [Use case 34: Related User Story: US 11.04.01](#11.04.01) Review Notification 
+* [Use case 35: Related User Story: US 11.05.01](#11.05.01) Add Review (Task Requester)
 
 
 | TYPE | DESCRIPTION|
@@ -484,36 +482,6 @@
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
 | ID |   <a name="11.01.01">**11.01.01**</a>  |
-| Name | Block Task Provider |
-| Participating Actors|Task Requester|
-|Goal |Block task provider (disallow them to bid on tasks posted by current user.)|
-|Trigger | User selects “Block” on UI showing Task Requestors Info. |
-| Precondition |User has account; |
-| Postcondition|The Blocked Task Provider is listed as “Blocked” for that Task Requester    |
-|Basic Flow|  1. System presents user with action item in UI to block a user when looking at that task providers information. <br/>2. User selects “Block” <br/>3. System present user with message that Task Provider is now blocked. <br/> 4. System updates UI for blocked Task Provider to indicate they are blocked. |
-|Alternative Flow||
-|Exception Flow| |
-|Related Artifacts| [Use case 34: US 11.02.01](#11.02.01) and profile from [Use case 9: US 03.01.01](#3.01.01)|
-
-
-| TYPE | DESCRIPTION|
-| ------------------  |---------------------------------------------------------|
-| ID |   <a name="11.02.01">**11.02.01**</a>  |
-| Name | Unblock Task Provider |
-| Participating Actors|Task Requester|
-|Goal |For a Task Provider to remove the block against a Task provider  |
-|Trigger |User selects “Unblock” on UI showing Task Requestors Info. |
-| Precondition |User has account and task provider has been previously blocked|
-| Postcondition|The Blocked Task Provider is no longer listed as “Blocked”  |
-|Basic Flow|  1.  System presents user with action item in UI to unblock a user when looking at that task providers information.  <br/> 2. User selects “Unblock”  <br/>3. System present user with message that Task Provider is no longer blocked.  <br/>4. System updates UI for blocked Task Provider to indicate they are no longer blocked. |
-|Alternative Flow||
-|Exception Flow| |
-|Related Artifacts| [Use case 33: US 11.01.01](#11.01.01) and profile from [Use case 9: US 03.01.01](#3.01.01)|
-
-
-| TYPE | DESCRIPTION|
-| ------------------  |---------------------------------------------------------|
-| ID |   <a name="11.03.01">**11.03.01**</a>  |
 | Name | Edit a Review |
 | Participating Actors|Task Requester|
 |Goal |Task requester have the edit review of a Task Provider updated in the system |
@@ -523,11 +491,11 @@
 |Basic Flow|  1. User enters new review into the comment field and adjust rating <br/> 2. User selects “Save” <br/>  3. System refreshes Review UI with new text edits and rating edits. |
 |Alternative Flow|2. User selects the cancel option and is returned to previous page.|
 |Exception Flow| |
-|Related Artifacts|[Use case 37: US 11.05.01](#11.05.01)|
+|Related Artifacts|[Use case 35: US 11.03.01](#11.03.01)|
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
-| ID |   <a name="11.04.01">**11.04.01**</a>  |
+| ID |   <a name="11.02.01">**11.02.01**</a>  |
 | Name | Review Notification |
 | Participating Actors|Task Provider|
 |Goal |For the Task Provider to be notified of a new “Review” |
@@ -537,11 +505,11 @@
 |Basic Flow| 1. System presents user with message indicating they have been reviewed. <br/>2. User selects message. <br/>3. System redirects user to the review.|
 |Alternative Flow|  *Ignore Notification* <br/>2.1 User swipes notification aside. |
 |Exception Flow| |
-|Extends| Extends from [Use case 35: US 11.03.01](#11.03.01) and [Use case 37: US 11.05.01](#11.05.01) |
+|Extends| Extends from [Use case 35: US 11.01.01](#11.01.01) and [Use case 37: US 11.03.01](#11.03.01) |
 
 | TYPE | DESCRIPTION|
 | ------------------  |---------------------------------------------------------|
-| ID |   <a name="11.05.01">**11.05.01**</a>  |
+| ID |   <a name="11.03.01">**11.03.01**</a>  |
 | Name | Add Review |
 | Participating Actors| Task Requester |
 |Goal | User can give a rating and review to the task provider|
@@ -551,4 +519,4 @@
 |Basic Flow| 1. The user selects the “Rate The Provider” option.  <br/> 2. The system presents the user with UI to rate and add a comment review (maximum: 300 char) <br/> 3. The user enters review and rating <br/> 4. The user selects save.  <br/> 5. The system refreshes the UI with the new rating saved <br/>|
 |Alternative Flow| *User Cancels* <br/> 2. User selects the 'back' option and is redirected to the previous page. <br/> *No rating* <br/> 4.1 The user saves without a rating <br/> 4.2 The system notifies the user to have a rating. |
 |Exception Flow| |
-|Related Artifacts|[Use case 35: US 11.03.01](#11.03.01) |
+|Related Artifacts|[Use case 33: US 11.01.01](#11.01.01) |
