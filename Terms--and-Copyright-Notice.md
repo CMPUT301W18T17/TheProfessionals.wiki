@@ -101,10 +101,15 @@ This allows a task to be represented with a marker on the map. It has three diff
 * **Select Task Map** - Available to the task requester, in which they can select or edit the location of the task.  
 * **Task View Map** - Allows task requester or provider to view the location of the task.      
 
-#### Trust Building
+#### Wow Factor
 To help build trust between our task providers and requesters, we feature the following functionalities
 * **Profile photos** - This allows a user to upload a photo what will be displayed next to their contact info.  
-* **Rating and Reviews** - This allows the task requester to review a task providers after a task status has been set to "Done"  
+* **Rating and Reviews** - This allows the task requester to review a task providers after a task status has been set to "Done"  <br />
+* We also added the functionality for providers and requesters to see their completed tasks. 
+* We added a splash screen to help create a better user experience
+* We added logout functionality, and the ability for the users to not need to sign in every time. 
+* We added a date parameter to the task, for when the requester needs a task completed by a certain date
+
 
 <br /> <br /> <br /> 
 
